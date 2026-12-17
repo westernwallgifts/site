@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://westernwallgifts.com/sitemap.xml
