@@ -1,0 +1,1345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Written in Jerusalem - a note placed in the Western Wall (Kotel), framed for home</title>
+<meta name="description" content="Your words, copied by hand, placed between the stones of the Western Wall, filmed for you, and delivered as a framed keepsake.">
+<style>
+@font-face{font-family:"Bricolage";src:url(fonts/bricolage-grotesque-latin-wght-normal.woff2) format("woff2");font-weight:200 800;font-display:swap}
+@font-face{font-family:"Rubik Variable";src:url(fonts/rubik-latin-wght-normal.woff2) format("woff2");font-weight:300 900;font-display:swap}
+@font-face{font-family:"Rubik Variable";src:url(fonts/rubik-hebrew-wght-normal.woff2) format("woff2");font-weight:300 900;font-display:swap;unicode-range:U+0590-05FF,U+200C-2010,U+20AA,U+25CC,U+FB1D-FB4F}
+@font-face{font-family:"Caveat Variable";src:url(fonts/caveat-latin-wght-normal.woff2) format("woff2");font-weight:400 700;font-display:swap}
+@font-face{font-family:"Amatic SC";src:url(fonts/amatic-sc-hebrew-700-normal.woff2) format("woff2");font-weight:700;unicode-range:U+0590-05FF,U+200C-2010,U+20AA,U+25CC,U+FB1D-FB4F}
+@font-face{font-family:"Amatic SC";src:url(fonts/amatic-sc-latin-700-normal.woff2) format("woff2");font-weight:700}
+@font-face{font-family:"Great Vibes";src:url(fonts/great-vibes-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Cormorant";src:url(fonts/cormorant-garamond-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:swap}
+
+:root{
+  --paper:#FCF9F4; --paper2:#F3ECE1; --ink:#2B2620; --ink2:#5C554B; --mute:#8C8478;
+  --blue:#55652A; --blue2:#44521F; --blueSoft:#EEF0E2; --stone:#D8CCB8; --stone2:#B9A88E;
+  --night:#2E2820; --line:#E9E1D4; --ok:#1F7A4D;
+  --r:22px; --shadow:0 1px 2px rgba(60,40,20,.06),0 14px 34px -14px rgba(80,55,25,.28); --terra:#B5643C;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Rubik Variable",system-ui,sans-serif;background:var(--paper);color:var(--ink);font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+input,textarea,select{font:inherit;color:inherit}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:"Bricolage","Rubik Variable",sans-serif;font-weight:720;letter-spacing:-.025em;line-height:1.04}
+.hand{font-family:"Caveat Variable",cursive;color:var(--terra);font-weight:600}
+.eyebrow{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);font-weight:500}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--blue);color:#fff;padding:17px 26px;border-radius:999px;font-weight:600;font-size:17px;text-decoration:none;transition:transform .15s,background .15s,box-shadow .15s;box-shadow:0 10px 24px -10px rgba(85,101,42,.6)}
+.btn:hover{background:var(--blue2);transform:translateY(-1px)}
+.btn .arr{transition:transform .15s}.btn:hover .arr{transform:translateX(3px)}
+.btn.ghost{background:transparent;color:var(--ink);box-shadow:none;padding:17px 8px}
+.btn.ghost:hover{color:var(--blue)}
+.btn.light{background:#fff;color:var(--ink);box-shadow:none}
+.btn.wide{width:100%;justify-content:center}
+
+/* promo + nav */
+.promo{background:var(--blue);color:#fff;font-size:14px;text-align:center;padding:9px 16px}
+.promo b{color:#E3D3A8;font-weight:600}
+nav{position:sticky;top:0;z-index:40;background:rgba(252,249,244,.9);backdrop-filter:blur(10px);border-bottom:1px solid transparent;transition:border-color .2s}
+nav.scrolled{border-color:var(--line)}
+nav .wrap{display:flex;align-items:center;height:68px;gap:28px}
+.logo{display:flex;align-items:center;gap:10px;font-family:"Bricolage";font-weight:750;font-size:19px;letter-spacing:-.02em;text-decoration:none}
+.logo svg{width:26px;height:26px}
+nav .links{display:flex;gap:26px;margin-left:auto;font-size:15px;color:var(--ink2)}
+nav .links a{text-decoration:none}nav .links a:hover{color:var(--blue)}
+nav .btn{padding:11px 20px;font-size:15px;box-shadow:none}
+
+/* hero */
+.hero{padding:44px 0 72px}
+.hero .wrap{display:grid;grid-template-columns:1.02fr 1fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(40px,4.6vw,62px)}
+.hero h1 em{font-style:normal;position:relative;color:var(--blue)}
+.hero h1 em svg{position:absolute;left:-2%;bottom:-.16em;width:104%;height:.36em}
+.hero p.lead{font-size:20px;color:var(--ink2);margin:24px 0 32px;max-width:520px}
+.hero .ctas{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.price-note{font-size:15px;color:var(--mute);margin-top:14px}
+.price-note s{color:var(--mute)}.price-note b{color:var(--ink)}
+.ticks{display:grid;grid-template-columns:1fr 1fr;gap:10px 20px;margin-top:34px;padding-top:26px;border-top:1px solid var(--line);font-size:15px;color:var(--ink2)}
+.ticks div{display:flex;gap:10px;align-items:flex-start}
+.ticks svg{flex:none;width:20px;height:20px;margin-top:2px;color:var(--blue)}
+.hero-media{position:relative}
+.hero-photo{border-radius:40px 40px 40px 160px;overflow:hidden;aspect-ratio:4/5;box-shadow:var(--shadow)}
+.hero-photo{position:relative;width:100%}
+.hero-media{width:100%}
+.hero-photo img,.hero-photo video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 62%;opacity:0;transform:scale(1.04);transition:opacity .5s ease,transform 3s ease}
+.hero-photo img.on,.hero-photo video.on{opacity:1;transform:scale(1)}
+.hero-photo video{object-position:50% 50%}
+.vtag{position:absolute;right:16px;top:16px;z-index:2;background:rgba(30,24,18,.55);color:#fff;font-size:12px;padding:4px 10px;border-radius:99px;opacity:0;transition:opacity .4s}
+.vtag.on{opacity:1}
+.hero-card{position:absolute;left:118px;bottom:6px;width:150px;transform:rotate(7deg);filter:drop-shadow(0 14px 18px rgba(60,40,20,.35));z-index:3;pointer-events:none}
+.hero-card img{display:block;width:100%}
+.hdots{position:absolute;left:0;right:0;bottom:18px;display:flex;justify-content:center;gap:8px;z-index:2}
+.hdots button{width:8px;height:8px;padding:0;border:0;border-radius:99px;background:rgba(255,255,255,.55);cursor:pointer;transition:width .3s,background .3s}
+.hdots button.on{width:26px;background:#fff}
+.hero-note{position:absolute;left:-46px;bottom:56px;width:210px;background:#fff;padding:16px 18px 14px;border-radius:4px;transform:rotate(-4deg);box-shadow:0 18px 40px -14px rgba(0,0,0,.35);font-family:"Caveat Variable";font-size:23px;line-height:1.15;color:#22263a}
+.hero-note small{display:block;font-family:"Rubik Variable";font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#a4562f;margin-top:10px}
+.hero-ann{position:absolute;right:-14px;top:-30px;display:flex;align-items:flex-end;gap:2px;font-size:27px;transform:rotate(4deg)}
+.hero-ann svg{width:54px;height:54px;margin-bottom:-18px}
+
+/* occasions */
+section{padding:88px 0}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:36px}
+.sec-head h2{font-size:clamp(32px,3.6vw,48px);max-width:640px}
+.sec-head p{color:var(--ink2);max-width:380px}
+.occ{padding-top:24px}
+.occ-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+.occ-card{position:relative;border-radius:var(--r);overflow:hidden;aspect-ratio:3/4;text-align:left;color:#fff;box-shadow:var(--shadow);transition:transform .25s}
+.occ-card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.occ-card:hover img{transform:scale(1.05)}.occ-card:hover{transform:translateY(-3px)}
+.occ-card::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 45%,rgba(0,0,0,.72))}
+.occ-card span{position:absolute;left:16px;right:16px;bottom:14px;z-index:1;font-family:"Bricolage";font-weight:650;font-size:20px;line-height:1.1}
+.occ-card span small{display:block;font-family:"Rubik Variable";font-weight:400;font-size:13px;opacity:.85;margin-top:4px}
+
+/* how */
+.how{background:var(--paper2)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.step{background:#fff;border-radius:22px;overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column}
+.step .pic{aspect-ratio:5/4;position:relative;overflow:hidden;background:#ddd}
+.step .pic img{width:100%;height:100%;object-fit:cover}
+.step .num{position:absolute;left:14px;top:8px;font-family:"Caveat Variable";font-weight:700;font-size:56px;color:#fff;text-shadow:0 2px 12px rgba(0,0,0,.35)}
+.step .txt{padding:22px 24px 26px}
+.step h3{font-size:24px;margin-bottom:8px}
+.step p{color:var(--ink2);font-size:16px}
+.wallvid{position:absolute;inset:0;background:#2a251f}
+.wallvid canvas{width:100%;height:100%;display:block}
+.wallvid .play{position:absolute;left:50%;top:50%;width:64px;height:64px;margin:-32px 0 0 -32px;border-radius:50%;background:rgba(255,255,255,.92);display:grid;place-items:center}
+.wallvid .play svg{width:22px;height:22px;margin-left:4px;color:var(--ink)}
+.wallvid .tag{position:absolute;left:0;bottom:0;right:0;padding:26px 14px 12px;color:#fff;font-size:12px;opacity:.95;background:linear-gradient(transparent,rgba(20,16,12,.6))}
+.timing{margin-top:28px;display:flex;gap:16px;align-items:center;background:#fff;border-radius:16px;padding:18px 22px;box-shadow:var(--shadow);font-size:16px}
+.timing svg{flex:none;width:34px;height:34px;color:var(--blue)}
+
+/* builder */
+.build{scroll-margin-top:70px}
+.builder{display:grid;grid-template-columns:1fr 470px;gap:44px;align-items:start}
+.panel{background:#fff;border-radius:26px;box-shadow:var(--shadow);padding:30px}
+.blk{padding:4px 0 26px;margin-bottom:24px;border-bottom:1px solid var(--line)}
+.blk:last-of-type{border-bottom:0;margin-bottom:8px;padding-bottom:6px}
+.blk-h{display:flex;align-items:center;gap:12px;margin-bottom:16px}
+.blk-h .n{width:30px;height:30px;border-radius:50%;background:var(--blueSoft);color:var(--blue);display:grid;place-items:center;font-weight:600;font-size:14px;flex:none}
+.blk-h .n.done{background:var(--blue);color:#fff}
+.blk-h h3{font-size:21px;letter-spacing:-.015em}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{padding:10px 16px;border-radius:999px;border:1.5px solid var(--line);font-size:15px;transition:all .15s;background:#fff}
+.chip:hover{border-color:var(--stone2)}
+.chip.on{background:var(--ink);border-color:var(--ink);color:#fff}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+label.f{display:block;font-size:13px;color:var(--mute);margin-bottom:6px;font-weight:500}
+.inp{width:100%;border:1.5px solid var(--line);border-radius:12px;padding:13px 14px;font-size:16px;background:#fff;transition:border-color .15s;outline:0}
+.inp:focus{border-color:var(--blue)}
+textarea.inp{resize:vertical;min-height:96px;line-height:1.45}
+.tabs{display:grid;grid-template-columns:repeat(3,1fr);background:var(--paper2);border-radius:14px;padding:4px;margin-bottom:16px}
+.tab{padding:11px 8px;border-radius:10px;font-size:15px;color:var(--ink2);display:flex;align-items:center;justify-content:center;gap:8px}
+.tab svg{width:18px;height:18px}
+.tab.on{background:#fff;color:var(--ink);box-shadow:0 1px 3px rgba(0,0,0,.1);font-weight:500}
+.pane{display:none}.pane.on{display:block}
+.blessings{display:flex;flex-direction:column;gap:8px;margin-bottom:12px}
+.bl{text-align:left;border:1.5px solid var(--line);border-radius:12px;padding:12px 14px;font-family:"Caveat Variable";font-size:21px;line-height:1.2;color:#22263a;transition:all .15s}
+.bl:hover{border-color:var(--stone2)}
+.bl.on{border-color:var(--blue);background:var(--blueSoft)}
+.sigrow{display:flex;gap:12px;align-items:stretch;margin-top:14px}
+.sigbox{flex:1;position:relative;height:92px;border:1.5px dashed var(--stone2);border-radius:12px;touch-action:none;background:#fff;cursor:crosshair}
+.sigbox canvas{position:absolute;inset:0;width:100%;height:100%}
+.sigbox .hint{position:absolute;inset:0;display:grid;place-items:center;color:var(--mute);font-size:14px;pointer-events:none;transition:opacity .2s}
+.mini{font-size:14px;color:var(--mute);text-decoration:underline;text-underline-offset:3px}
+.padbox{position:relative;height:250px;border:1.5px solid var(--line);border-radius:14px;touch-action:none;background:#fff;cursor:crosshair;overflow:hidden}
+.padbox canvas{position:absolute;inset:0;width:100%;height:100%}
+.padbox .hint{position:absolute;inset:0;display:grid;place-items:center;color:var(--mute);pointer-events:none;transition:opacity .2s;font-family:"Caveat Variable";font-size:26px}
+.padtools{display:flex;gap:16px;margin-top:10px;font-size:14px}
+.drop{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;min-height:180px;border:1.5px dashed var(--stone2);border-radius:14px;text-align:center;padding:20px;cursor:pointer;background:#fff;color:var(--ink2)}
+.drop svg{width:34px;height:34px;color:var(--blue)}
+.drop img{max-height:150px;border-radius:8px}
+.note-tip{font-size:14px;color:var(--mute);margin-top:10px}
+.toggle{display:flex;gap:14px;align-items:flex-start;margin-top:18px;padding:14px 16px;border-radius:14px;background:var(--paper2);cursor:pointer}
+.toggle input{position:absolute;opacity:0}
+.sw{flex:none;width:42px;height:24px;border-radius:99px;background:#cfcac0;position:relative;transition:background .2s;margin-top:2px}
+.sw::after{content:"";position:absolute;left:3px;top:3px;width:18px;height:18px;border-radius:50%;background:#fff;transition:transform .2s}
+.toggle input:checked+.sw{background:var(--blue)}
+.toggle input:checked+.sw::after{transform:translateX(18px)}
+.toggle b{font-weight:600;display:block;font-size:15px}.toggle span{font-size:14px;color:var(--ink2)}
+.pkgs{display:grid;gap:10px}
+.pkg{display:grid;grid-template-columns:auto 1fr auto;gap:14px;align-items:center;text-align:left;border:1.5px solid var(--line);border-radius:16px;padding:16px 18px;position:relative;transition:all .15s;background:#fff}
+.pkg:hover{border-color:var(--stone2)}
+.pkg.on{border-color:var(--blue);box-shadow:0 0 0 3px var(--blueSoft)}
+.pkg .rd{width:20px;height:20px;border-radius:50%;border:2px solid #c9c4ba}
+.pkg.on .rd{border:6px solid var(--blue)}
+.pkg b{font-size:17px;font-weight:600}
+.pkg small{display:block;color:var(--ink2);font-size:14px;line-height:1.4;margin-top:2px}
+.pkg .pr{text-align:right;font-weight:600;font-size:18px;white-space:nowrap}
+.pkg .pr s{display:block;font-weight:400;font-size:13px;color:var(--mute)}
+.pkg .badge{position:absolute;top:-10px;left:50px;background:var(--ink);color:#fff;font-size:11px;letter-spacing:.08em;text-transform:uppercase;padding:3px 9px;border-radius:99px}
+.summary{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:22px}
+.summary .tot{font-size:14px;color:var(--mute)}
+.summary .tot b{display:block;font-family:"Bricolage";font-size:30px;color:var(--ink);letter-spacing:-.02em;line-height:1.1}
+.summary .tot b s{font-family:"Rubik Variable";font-size:16px;font-weight:400;color:var(--mute);margin-left:6px}
+.reassure{display:flex;gap:18px;flex-wrap:wrap;margin-top:16px;font-size:13px;color:var(--mute)}
+.reassure span{display:flex;gap:6px;align-items:center}
+.reassure svg{width:15px;height:15px}
+
+.preview{position:sticky;top:92px}
+.frame{padding:16px;border-radius:3px;box-shadow:0 30px 60px -24px rgba(0,0,0,.45),0 4px 10px rgba(0,0,0,.12),inset 0 0 0 1px rgba(0,0,0,.15),inset 3px 3px 0 rgba(255,255,255,.25),inset -3px -3px 0 rgba(0,0,0,.18);background:linear-gradient(135deg,#c9a06a,#b98d57 40%,#c79d66 70%,#a97c48);transition:background .3s}
+.frame.olive{background:#b0834f url(img/olive-wood.jpg) center/cover}
+.frame .mat{background:#f4f0e7;padding:0}
+.frame canvas{width:100%;display:block;aspect-ratio:16/10}
+.prev-cap{display:flex;justify-content:space-between;align-items:center;margin-top:16px;font-size:14px;color:var(--mute)}
+.prev-cap .hand{font-size:22px}
+.prev-wall{position:relative;height:0}
+
+/* inside the box */
+.inside .wrap{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.inside .photo{border-radius:26px;overflow:hidden;aspect-ratio:1;box-shadow:var(--shadow)}
+.inside .photo img{width:100%;height:100%;object-fit:cover}
+.inside h2{font-size:clamp(32px,3.6vw,46px);margin-bottom:22px}
+.list{display:grid;gap:18px}
+.list div{display:grid;grid-template-columns:44px 1fr;gap:14px}
+.list .ic{width:44px;height:44px;border-radius:12px;background:var(--blueSoft);color:var(--blue);display:grid;place-items:center}
+.list .ic svg{width:22px;height:22px}
+.list b{display:block;font-weight:600}
+.list span{color:var(--ink2);font-size:16px}
+
+/* promise */
+.promise{background:var(--night);color:#F3EFE8;border-radius:32px;margin:0 24px;padding:72px 0}
+.promise .wrap{display:grid;grid-template-columns:1fr 1.1fr;gap:56px;align-items:center}
+.pnote{display:flex;align-items:center;gap:26px;margin-top:34px}
+.pnote figure{flex:0 0 150px;margin:0;background:#F6F1E7;padding:9px 9px 30px;border-radius:4px;transform:rotate(-4deg);box-shadow:0 18px 40px rgba(0,0,0,.35)}
+.pnote figure img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover}
+.pnote .psig{font-family:"Caveat Variable";font-size:27px;line-height:1.2;color:#D9C9A0;margin:0 0 18px}
+.btn-light{background:#F3EFE8;color:#2E2820}
+.btn-light:hover{background:#fff}
+@media(max-width:560px){.pnote{gap:18px}.pnote figure{flex-basis:104px}.pnote .psig{font-size:21px}.pnote .btn{white-space:nowrap;padding:13px 18px;font-size:15px}.pgrid{gap:10px}.pcard{display:grid;grid-template-columns:24px 1fr;column-gap:14px;padding:16px 18px}.pcard svg{grid-row:span 2;margin:2px 0 0;width:24px;height:24px}.pcard span{font-size:14px}}
+.promise h2{font-size:clamp(34px,4vw,54px)}
+.promise h2 .hand{color:#D9C9A0;font-size:1.05em}
+.promise p{color:#C9C2B7;margin-top:18px}
+.pgrid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.pcard{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.08);border-radius:18px;padding:20px 20px 22px}
+.pcard svg{width:26px;height:26px;color:#D9C9A0;margin-bottom:12px}
+.pcard b{display:block;font-size:17px;font-weight:600;margin-bottom:4px;color:#fff}
+.pcard span{font-size:15px;color:#C9C2B7}
+
+/* faith */
+.faith .wrap{display:grid;grid-template-columns:1.1fr 1fr;gap:56px;align-items:center}
+.faith .photo{border-radius:26px;overflow:hidden;aspect-ratio:4/5;max-height:560px;box-shadow:var(--shadow)}
+.faith .photo img{width:100%;height:100%;object-fit:cover}
+.faith h2{font-size:clamp(30px,3.4vw,44px);margin-bottom:18px}
+.faith p{color:var(--ink2);margin-bottom:14px}
+.faith blockquote{font-family:"Caveat Variable";font-size:30px;color:var(--terra);line-height:1.2;margin:22px 0 26px}
+.faith blockquote small{display:block;font-family:"Rubik Variable";font-size:13px;color:var(--mute);letter-spacing:.08em;text-transform:uppercase;margin-top:6px}
+
+/* faq */
+.faq .wrap{max-width:860px}
+.faq h2{font-size:clamp(32px,3.6vw,46px);margin-bottom:30px;text-align:center}
+details{border-bottom:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;padding:22px 40px 22px 0;font-weight:500;font-size:18px;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";position:absolute;right:6px;top:50%;width:12px;height:12px;border-right:2px solid var(--ink);border-bottom:2px solid var(--ink);transform:translateY(-70%) rotate(45deg);transition:transform .2s}
+details[open] summary::after{transform:translateY(-30%) rotate(-135deg)}
+details p{padding:0 0 22px;color:var(--ink2)}
+
+/* final */
+.final{position:relative;padding:0;margin:40px 24px 24px;border-radius:32px;overflow:hidden;min-height:560px;display:flex;align-items:center;color:#fff}
+.final img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 30%}
+.final::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(18,16,14,.82) 0%,rgba(18,16,14,.55) 45%,rgba(18,16,14,0) 75%);z-index:1}
+.final .wrap{position:relative;z-index:2;width:100%}
+.final h2{font-size:clamp(36px,4.6vw,62px);max-width:600px}
+.final p{font-size:19px;max-width:480px;margin:20px 0 30px;color:#E9E4DC}
+footer{padding:40px 0 110px;font-size:14px;color:var(--mute)}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+
+/* sticky mobile bar */
+.mbar{position:fixed;left:12px;right:12px;bottom:12px;z-index:50;display:none;align-items:center;justify-content:space-between;gap:12px;background:var(--ink);color:#fff;border-radius:18px;padding:10px 10px 10px 18px;box-shadow:0 16px 40px -12px rgba(0,0,0,.5);transform:translateY(130%);transition:transform .3s}
+.mbar.show{transform:none}
+.mbar small{display:block;font-size:12px;opacity:.7}
+.mbar b{font-size:17px}
+.mbar .btn{padding:13px 18px;font-size:15px}
+
+/* checkout */
+.modal{position:fixed;inset:0;z-index:80;background:rgba(15,14,12,.55);backdrop-filter:blur(4px);display:none;align-items:center;justify-content:center;padding:20px}
+.modal.on{display:flex}
+.sheet{background:#fff;border-radius:26px;width:100%;max-width:880px;max-height:92vh;overflow:auto;display:grid;grid-template-columns:1fr 330px;animation:pop .25s ease}
+@keyframes pop{from{transform:translateY(16px);opacity:0}}
+.sheet .l{padding:32px}
+.sheet .r{background:var(--paper2);padding:32px;border-radius:0 26px 26px 0}
+.sheet h3{font-size:28px;margin-bottom:6px}
+.sheet .sub{color:var(--ink2);font-size:15px;margin-bottom:22px}
+.fld{margin-bottom:14px}
+.seg{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.seg button{border:1.5px solid var(--line);border-radius:12px;padding:12px;font-size:15px;text-align:left}
+.seg button.on{border-color:var(--blue);background:var(--blueSoft)}
+.seg button small{display:block;color:var(--mute);font-size:13px}
+.check{display:flex;gap:10px;align-items:flex-start;font-size:15px;margin:14px 0;cursor:pointer}
+.check input{margin-top:4px;accent-color:var(--blue);width:18px;height:18px}
+.line{display:flex;justify-content:space-between;font-size:15px;padding:8px 0;color:var(--ink2)}
+.line.t{border-top:1px solid #dcd6cb;margin-top:8px;padding-top:14px;color:var(--ink);font-weight:600;font-size:18px}
+.line.disc{color:var(--ok)}
+.mini-prev{width:200px;margin:0 auto 18px;background:url(img/olive-wood.jpg) center/cover;padding:7px;border-radius:3px;box-shadow:0 10px 24px -10px rgba(0,0,0,.4)}
+.mini-prev .m{background:#f4f0e7;padding:0}
+.mini-prev img{width:100%}
+.x{position:absolute;right:18px;top:14px;font-size:28px;color:var(--mute)}
+.paynote{display:none;margin-top:14px;padding:14px 16px;border-radius:12px;background:var(--blueSoft);color:var(--blue2);font-size:14px}
+.paynote.on{display:block}
+.secure{display:flex;justify-content:center;gap:6px;align-items:center;font-size:13px;color:var(--mute);margin-top:12px}
+.secure svg{width:14px;height:14px}
+
+
+.strip{background:var(--paper2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.strip .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;padding-top:26px;padding-bottom:26px}
+.strip .wrap>div{display:grid;grid-template-columns:44px 1fr;column-gap:12px;align-items:center}
+.strip .si{grid-row:span 2;width:44px;height:44px;border-radius:50%;background:#fff;display:grid;place-items:center;color:var(--terra);font-size:20px;box-shadow:var(--shadow)}
+.strip b{font-weight:600;font-size:17px}.strip small{color:var(--ink2);font-size:14px}
+.arrives .arr-grid{display:grid;grid-template-columns:1.25fr 1fr;grid-template-rows:repeat(2,300px);gap:18px}
+.arrives figure{position:relative;border-radius:26px;overflow:hidden;box-shadow:var(--shadow);margin:0;background:#eee}
+.arrives figure.big{grid-row:span 2}
+.arrives figure img{width:100%;height:100%;object-fit:cover}
+.arrives figure.prod img{object-fit:contain}
+.arrives .rtag{position:absolute;right:12px;top:12px;background:rgba(30,24,18,.5);color:#fff;font-size:11px;padding:3px 9px;border-radius:99px}
+.arrives figcaption{position:absolute;left:18px;bottom:14px;background:rgba(252,249,244,.92);padding:4px 14px;border-radius:999px;font-size:22px}
+.promise{background:linear-gradient(rgba(46,40,32,.86),rgba(46,40,32,.92)),url(img/stone.jpg) center/cover}
+@media (max-width:980px){
+  .strip .wrap{grid-template-columns:1fr;gap:14px}
+  .arrives .arr-grid{grid-template-columns:1fr 1fr;grid-template-rows:none}
+  .arrives figure.big{grid-column:span 2;grid-row:auto;aspect-ratio:4/3}
+  .arrives figure{aspect-ratio:1}
+  .hero-photo{border-radius:28px 28px 28px 90px}
+}
+
+
+/* friendly builder */
+.panel{padding:34px 34px 28px;min-width:0}
+.builder>*{min-width:0}
+.madlib{font-family:"Caveat Variable";font-size:34px;line-height:1.5;color:var(--ink);background:linear-gradient(transparent 0,transparent 100%);padding:6px 4px 22px;border-bottom:1px dashed var(--line);margin-bottom:26px}
+.madlib .ml-lead{font-weight:500}
+.blank{font-family:"Caveat Variable";font-size:34px;font-weight:600;color:var(--blue);border:0;border-bottom:2.5px solid var(--stone2);background:transparent;outline:0;width:240px;max-width:100%;padding:0 4px;margin:0 6px 0 4px;transition:border-color .2s}
+.blank:focus{border-color:var(--blue)}
+.blank::placeholder{color:#c8bda9}
+.part{margin-bottom:30px}
+.part-h{display:flex;align-items:baseline;gap:14px;margin-bottom:14px;flex-wrap:wrap}
+.part-h h3{font-size:24px}
+.part-h .hand{font-size:22px}
+.occ-b.chip,.occ-b.chip:hover{padding:0;border:0;background:none;border-radius:0}
+.occ-b.chip.on{background:none;color:var(--ink)}
+.occs{display:flex;gap:12px;overflow-x:auto;padding:4px 2px 10px;scrollbar-width:thin}
+.occ-b{flex:none;width:92px;text-align:center;font-size:14px;color:var(--ink2);line-height:1.25}
+.occ-b .ph{display:block;width:78px;height:78px;margin:0 auto 8px;border-radius:50%;overflow:hidden;background:var(--paper2);border:3px solid transparent;box-shadow:0 0 0 1px var(--line);transition:transform .2s,border-color .2s;display:grid;place-items:center;color:var(--terra)}
+.occ-b .ph img{width:100%;height:100%;object-fit:cover}
+.occ-b .ph svg{width:30px;height:30px}
+.occ-b:hover .ph{transform:translateY(-2px)}
+.occ-b.on .ph{border-color:var(--blue);box-shadow:0 6px 16px -6px rgba(85,101,42,.6)}
+.occ-b.on{color:var(--ink);font-weight:600}
+.ways{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:18px;background:none;padding:0}
+.ways .tab{display:grid;grid-template-columns:auto 1fr;column-gap:10px;text-align:left;align-items:center;padding:14px;border:1.5px solid var(--line);border-radius:16px;background:#fff;color:var(--ink2)}
+.ways .tab svg{grid-row:span 2;width:26px;height:26px;color:var(--terra);display:block}
+.ways .tab b{font-size:15px;font-weight:600;color:var(--ink)}
+.ways .tab small{font-size:12.5px;color:var(--mute)}
+.ways .tab.on{border-color:var(--blue);background:var(--blueSoft);box-shadow:none}
+.blessings{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:18px}
+.bl{position:relative;background:#fffdf8;border:0;border-radius:3px;padding:18px 18px 22px;font-size:21px;line-height:1.22;box-shadow:0 1px 2px rgba(60,40,20,.12),0 8px 18px -10px rgba(60,40,20,.35);transform:rotate(-1deg);transition:transform .2s,box-shadow .2s;background-image:repeating-linear-gradient(transparent 0 25px,rgba(120,100,70,.08) 25px 26px)}
+.bl:nth-child(even){transform:rotate(1.2deg)}
+.bl:hover{transform:rotate(0) translateY(-3px)}
+.bl.on{transform:rotate(0) translateY(-4px);box-shadow:0 0 0 2.5px var(--blue),0 14px 26px -12px rgba(60,40,20,.45);background-color:#fffdf8}
+.bl.on::after{content:"✓";position:absolute;right:-9px;top:-9px;width:26px;height:26px;border-radius:50%;background:var(--blue);color:#fff;font:600 14px/26px "Rubik Variable";text-align:center}
+.own{margin-bottom:14px}
+.lined{width:100%;border:1.5px solid var(--line);border-radius:12px;padding:10px 14px;font-family:"Caveat Variable";font-size:23px;line-height:30px;min-height:96px;resize:vertical;outline:0;background:#fffdf8 repeating-linear-gradient(transparent 0 29px,rgba(120,100,70,.12) 29px 30px);background-position:0 9px}
+.lined:focus{border-color:var(--blue)}
+.signwrap{display:flex;align-items:center;gap:12px}
+.signwrap .hand{font-size:22px;white-space:nowrap}
+.signwrap .sigbox{flex:1;height:76px;border:0;border-bottom:2px solid var(--stone2);border-radius:0;background:transparent}
+.signwrap .sigbox .hint{font-family:"Caveat Variable";font-size:22px;color:#c8bda9}
+.toggle{background:var(--paper2)}
+.pkgs{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.pkg{display:flex;flex-direction:column;padding:0;overflow:hidden;border-radius:18px;border:2px solid var(--line);background:#fff;text-align:left;gap:0}
+.pkg img{width:100%;aspect-ratio:1;object-fit:cover}
+.pkg .pk-t{padding:12px 14px 2px}
+.pkg .pk-t b{font-size:16px}
+.pkg .pk-t small{font-size:13px;margin-top:2px}
+.pkg .pr{padding:4px 14px 14px;text-align:left;font-size:17px}
+.pkg .pr s{display:inline;margin-left:4px}
+.pkg .ck{position:absolute;top:10px;right:10px;width:26px;height:26px;border-radius:50%;background:rgba(255,255,255,.9);border:2px solid var(--line)}
+.pkg.on .ck{background:var(--blue);border-color:var(--blue)}
+.pkg.on .ck::after{content:"✓";color:#fff;font:600 14px/22px "Rubik Variable";display:block;text-align:center}
+.pkg .badge{top:10px;left:10px;z-index:1}
+.pkg.on{box-shadow:0 0 0 3px var(--blueSoft);border-color:var(--blue)}
+.summary{position:sticky;bottom:12px;background:#fff;border-radius:18px;padding:12px 12px 12px 18px;box-shadow:0 10px 30px -12px rgba(60,40,20,.35);border:1px solid var(--line)}
+.summary .tot span{font-size:14px;color:var(--mute)}
+.summary .tot b{font-size:26px}
+@media (max-width:980px){
+  .madlib,.blank{font-size:29px}
+  .blank{width:100%;margin:0 0 4px}
+  .ways{grid-template-columns:repeat(3,1fr);gap:6px}
+  .ways .tab{display:flex;flex-direction:column;align-items:center;text-align:center;gap:6px;padding:12px 6px}
+  .ways .tab small{display:none}
+  .ways .tab b{font-size:13px;line-height:1.2}
+  .pkg .badge{font-size:9px;padding:2px 7px;top:6px;left:6px}
+  .pkg .ck{width:20px;height:20px;top:6px;right:6px}
+  .preview{max-width:270px}
+  .prev-cap{flex-direction:column;align-items:center;gap:2px}
+  .blessings{grid-template-columns:1fr}
+  .pkgs{grid-template-columns:1fr 1fr 1fr;gap:8px}
+  .pkg .pk-t small{display:none}
+  .pkg .pk-t{padding:10px 10px 0}.pkg .pr{padding:2px 10px 12px;font-size:15px}.pkg .pr s{display:none}
+  .panel{padding:22px 18px}
+}
+
+
+.why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.why-c{background:#fffdf8;border-radius:4px;padding:26px 26px 30px;box-shadow:0 1px 2px rgba(60,40,20,.1),0 14px 30px -16px rgba(60,40,20,.35);transform:rotate(-.8deg);background-image:repeating-linear-gradient(transparent 0 33px,rgba(120,100,70,.08) 33px 34px)}
+.why-c:nth-child(2){transform:rotate(.9deg)}
+.why-k{display:block;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--mute);margin-bottom:10px}
+.why-c p{font-size:27px;line-height:1.25;color:var(--ink)}
+.why-note{font-size:13px;color:var(--mute);margin-top:18px;text-align:center}
+.rev-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.rev{background:#fff;border-radius:20px;padding:24px;box-shadow:var(--shadow)}
+.rev .st{color:#C9962E;letter-spacing:2px;font-size:16px}
+.rev p{margin:12px 0 16px;color:var(--ink2)}
+.rev .who{display:flex;gap:12px;align-items:center;font-size:14px}
+.rev .who img{width:44px;height:44px;border-radius:50%;object-fit:cover}
+.rev .who b{display:block;font-weight:600;color:var(--ink)}
+.rev .vf{font-size:12px;color:var(--ok)}
+@media (max-width:980px){.why-grid,.rev-grid{grid-template-columns:1fr}}
+
+
+.custom .wrap{display:grid;grid-template-columns:1fr 1.1fr;gap:64px;align-items:center}
+.custom .photo{border-radius:26px;overflow:hidden;aspect-ratio:4/5;box-shadow:var(--shadow)}
+.custom .photo img{width:100%;height:100%;object-fit:cover}
+.custom h2{font-size:clamp(32px,3.6vw,46px);margin:12px 0 20px}
+.custom p{color:var(--ink2);margin-bottom:14px}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:26px}
+.facts div{background:var(--paper2);border-radius:16px;padding:16px 18px}
+.facts b{display:block;font-family:"Bricolage";font-size:30px;letter-spacing:-.02em;color:var(--blue)}
+.facts span{font-size:14px;color:var(--ink2)}
+@media (max-width:980px){.custom .wrap{grid-template-columns:1fr;gap:28px}.custom .photo{aspect-ratio:4/3}.facts b{font-size:24px}}
+
+
+.arr-list{margin-top:30px}
+.list4{grid-template-columns:repeat(4,1fr);gap:22px}
+.list4>div{grid-template-columns:1fr;gap:10px}
+.cq{font-family:"Caveat Variable";font-size:28px;color:var(--terra);line-height:1.2;margin:20px 0 6px}
+.cq small{display:block;font-family:"Rubik Variable";font-size:13px;color:var(--mute);margin-top:6px}
+.why{padding-top:20px}
+.build{background:var(--paper2)}
+.build .panel{background:#fff}
+@media (max-width:980px){.list4{grid-template-columns:1fr 1fr}}
+
+
+.hero-prod{position:absolute;left:-40px;bottom:40px;width:170px;background:#fff;padding:8px 8px 4px;border-radius:12px;box-shadow:0 20px 40px -14px rgba(60,40,20,.45);transform:rotate(-3deg)}
+.hero-prod img{border-radius:6px;aspect-ratio:1;object-fit:cover;object-position:50% 45%}
+.hero-prod .hand{display:block;text-align:center;font-size:20px;padding:2px 0}
+.hero-photo{aspect-ratio:4/5}
+.who .wrap{display:grid;grid-template-columns:1fr 1.1fr;gap:56px;align-items:center}
+.who .photo{position:relative;border-radius:26px;overflow:hidden;aspect-ratio:4/5;max-height:560px;box-shadow:var(--shadow)}
+.who .photo img{width:100%;height:100%;object-fit:cover}
+.who .ill{position:absolute;right:12px;bottom:12px;background:rgba(0,0,0,.45);color:#fff;font-size:11px;padding:3px 8px;border-radius:99px}
+.who h2{font-size:clamp(30px,3.4vw,44px);margin:12px 0 18px}
+.who p{color:var(--ink2);margin-bottom:14px}
+.who .btn{margin-top:10px}
+.tline{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:14px;position:relative}
+.tline div{background:var(--paper2);border-radius:12px;padding:10px 12px;font-size:13px;line-height:1.3}
+.tline b{display:block;color:var(--blue);font-size:13px;margin-bottom:2px}
+.tline span{color:var(--ink2)}
+.mini-note{font-size:14px;color:var(--ink2);margin:6px 0 12px}
+.refund{font-size:12.5px;color:var(--ink2);margin-top:10px;line-height:1.4;text-align:center}
+.x{width:44px;height:44px;display:grid;place-items:center;right:8px;top:6px}
+.wallvid .tag{font-size:13px;opacity:.95}
+@media (max-width:980px){
+  .hero .wrap{display:flex;flex-direction:column;gap:18px}
+  .hero-copy{order:1}.hero-media{order:2;margin-bottom:0}
+  .hero h1{font-size:34px}
+  .hero p.lead{font-size:17px;margin:14px 0 18px}
+  .hero-photo{aspect-ratio:4/3;border-radius:24px}
+  .hero-prod{display:block;left:auto;right:10px;bottom:-18px;width:110px}
+  .hdots{justify-content:flex-start;left:20px;bottom:14px}
+  .hero-card{left:auto;right:96px;bottom:-30px;width:96px}
+  .hero-prod .hand{font-size:16px}
+  .ticks{margin-top:18px;padding-top:16px}
+  .promo{font-size:13px;padding:7px 12px}
+  .who .wrap{grid-template-columns:1fr;gap:24px}.who .photo{aspect-ratio:4/3}
+  .tline{grid-template-columns:1fr}
+  .tline div{display:flex;gap:8px;align-items:baseline}.tline b{white-space:nowrap}
+  .pkgs{grid-template-columns:1fr!important;gap:8px}
+  .pkg{flex-direction:row!important;align-items:center;min-height:76px}
+  .pkg img{width:72px!important;height:72px;aspect-ratio:1;flex:none}
+  .pkg .pk-t{flex:1;padding:8px 10px!important}
+  .pkg .pk-t small{display:block!important}
+  .pkg .pr{padding:0 44px 0 0!important;font-size:16px!important;text-align:right}
+  .pkg .pr s{display:block!important;margin:0}
+  .pkg .ck{top:50%!important;transform:translateY(-50%);right:12px!important}
+  .pkg .badge{top:4px!important;left:4px!important}
+  .ways .tab b{font-size:14px}
+  .signwrap{flex-direction:column;align-items:stretch;gap:6px}
+  .signwrap .sigbox{height:120px;border:1.5px dashed var(--stone2);border-radius:12px}
+  .modal{padding:0;align-items:flex-end}
+  .sheet{max-height:100dvh;border-radius:22px 22px 0 0}
+  .sheet .r{border-radius:0;padding-bottom:calc(24px + env(safe-area-inset-bottom))}
+  .mbar{bottom:calc(12px + env(safe-area-inset-bottom))}
+  .final::before{background:linear-gradient(180deg,rgba(18,16,14,.15) 0%,rgba(18,16,14,.85) 55%)}
+  .final{align-items:flex-end}.final .wrap{padding-bottom:34px}
+}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
+.rv.in{opacity:1;transform:none}
+
+@media (max-width:980px){
+  .hero .wrap,.builder,.inside .wrap,.promise .wrap,.faith .wrap{grid-template-columns:1fr}
+  .hero-note{left:12px;bottom:-26px;width:180px;font-size:20px}
+  .hero-ann{display:none}
+  .occ-grid{grid-template-columns:repeat(5,72%);overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px;margin:0 -24px;padding-left:24px;padding-right:24px}
+  .occ-card{scroll-snap-align:start}
+  .steps{grid-template-columns:1fr}
+  .preview{position:relative;top:0;order:-1;max-width:360px;margin:0 auto}
+  nav .links{display:none}
+  .sheet{grid-template-columns:1fr}.sheet .r{border-radius:0 0 26px 26px}
+  .mbar{display:flex}
+  .pgrid{grid-template-columns:1fr}
+  .promise{margin:0 12px}.final{margin:30px 12px 12px}
+  section{padding:64px 0}
+  .ticks{grid-template-columns:1fr}
+  .sec-head{flex-direction:column;align-items:flex-start;gap:10px}
+  .logo{font-size:17px;white-space:nowrap}
+  nav .btn{white-space:nowrap;padding:10px 16px;font-size:14px}
+  nav .wrap{gap:12px}
+  .tab svg{display:none}
+  .tab{font-size:14px;white-space:nowrap}
+  .row2{grid-template-columns:1fr}
+  .hero{padding-top:16px}
+  .hero-note{display:none}
+  .hero-media{margin-top:8px}
+  .summary .btn{padding:15px 20px}
+}
+@media (max-width:700px){.arrives .arr-grid figure:not(.big) figcaption{font-size:14px;padding:2px 9px;left:8px;bottom:8px}}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+
+/* video section */
+.vid{padding:96px 0;background:#efe8dc}
+.vid-head{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:end;margin-bottom:40px}
+.vid-head h2{font-size:clamp(32px,3.8vw,50px)}
+.vid-head h2 .hand{color:var(--terra);font-size:1.05em}
+.vid-head p{color:var(--ink2);font-size:18px}
+.vid-row{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.vid-row figure{position:relative;margin:0;border-radius:24px;overflow:hidden;box-shadow:var(--shadow);background:#fcf9f4}
+.vid-row img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover}
+.vid-row .rtag{position:absolute;right:12px;top:12px;background:rgba(30,24,18,.5);color:#fff;font-size:11px;padding:3px 9px;border-radius:99px}
+.vid-row figcaption{display:flex;align-items:center;gap:10px;padding:14px 16px;font-weight:600;font-size:16px}
+.vid-row figcaption b{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--terra);color:#fff;font-size:14px;flex:none}
+.vid-foot{display:flex;align-items:center;justify-content:space-between;gap:28px;margin-top:34px;flex-wrap:wrap}
+.vid-foot ul{display:flex;flex-wrap:wrap;gap:10px 26px;list-style:none;margin:0;padding:0;color:var(--ink2);font-size:16px}
+.vid-foot li{display:flex;align-items:center;gap:8px}
+.vid-foot li:before{content:"";width:18px;height:18px;flex:none;background:no-repeat center/contain url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2355652a' stroke-width='2.4'%3E%3Cpath d='m5 12.5 4.5 4.5L19 7.5'/%3E%3C/svg%3E")}
+@media(max-width:860px){
+  .vid{padding:64px 0}
+  .vid-head{grid-template-columns:1fr;gap:14px;margin-bottom:26px}
+  .vid-row{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;margin:0 -24px;padding:0 24px 8px}
+  .vid-row figure{flex:0 0 72%;scroll-snap-align:center}
+  .vid-foot{flex-direction:column;align-items:flex-start}
+}
+
+.unique-note{display:flex;align-items:flex-start;gap:10px;margin-top:14px;max-width:520px;color:var(--ink2);font-size:15px;line-height:1.5}
+.unique-note svg{width:20px;height:20px;flex:none;margin-top:2px;color:var(--terra)}
+.unique-note b{color:var(--ink)}
+.unique{margin-top:28px;display:grid;grid-template-columns:auto 1fr;gap:28px 48px;align-items:center;background:#fff;border-radius:24px;padding:28px 34px;box-shadow:var(--shadow)}
+.unique .u-head .hand{color:var(--terra);font-size:24px;display:block}
+.unique h3{font-size:24px;margin:2px 0 0;max-width:260px;line-height:1.2}
+.unique ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.unique li b{display:block;font-size:16px;margin-bottom:4px}
+.unique li span{color:var(--ink2);font-size:15px;line-height:1.45}
+@media(max-width:860px){.unique{grid-template-columns:1fr;padding:22px}.unique ul{grid-template-columns:1fr;gap:14px}}
+</style>
+</head>
+<body>
+
+<div class="promo">Free US shipping · A printable gift card the moment you order · Placed in the Western Wall in Jerusalem within 14 days</div>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Written in Jerusalem home">
+      <svg viewBox="0 0 26 26" fill="none"><path d="M4 7.5 21 4.5l1.2 13.8L5.4 21.5z" fill="#fff" stroke="#15171C" stroke-width="1.6" stroke-linejoin="round"/><path d="M12.3 6 13.6 20" stroke="#B5643C" stroke-width="1.6"/></svg>
+      Written in Jerusalem
+    </a>
+    <a class="btn" href="#build" data-cta="nav" style="margin-left:auto">Write their note</a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div class="hero-copy">
+      <div class="eyebrow" id="hEye">A gift carried to the Western Wall in Jerusalem</div>
+      <h1 style="margin-top:14px" id="hH1">You can't be at the Wall. <em>Your words can.</em></h1>
+      <p class="lead" id="hLead">Write a blessing for someone you love. We carry it by hand to the Western Wall in Jerusalem, film the moment, and send them a framed keepsake: their words beside a photo of the Wall.</p>
+      <div class="ctas">
+        <a class="btn" href="#build" data-cta="hero">Write their note <span class="arr">→</span></a>
+      </div>
+      <div class="price-note">Framed keepsake <b>$129</b> · Note and video from <b>$39</b> · Free US shipping</div>
+      <div class="unique-note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.4 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/></svg><span><b>One of a kind.</b> Their words, copied by hand, placed on their own day, on their own video. No two are ever alike.</span></div>
+      <div class="ticks">
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Placed by hand within 14 days</div>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>You get the video of the moment</div>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Framed, ready to hang, or in Holy Land olive wood</div>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Placed and filmed, or every dollar back</div>
+      </div>
+    </div>
+    <div class="hero-media">
+      <div class="hero-photo" id="hCar">
+        <img id="hImg" class="on" src="img/gift-grandma.jpg" alt="A grandmother holding the framed keepsake at the kitchen table, her family around her" fetchpriority="high">
+        <img src="img/hand-note.jpg" data-ill alt="A hand placing a folded note between the stones of the Western Wall" loading="lazy" style="object-position:50% 55%">
+        <img src="img/gift-family-wall.jpg" alt="A family looking at the framed keepsake on their wall" loading="lazy">
+        <img src="img/gift-dinner.jpg" alt="A family dinner where the framed keepsake is given" loading="lazy" style="object-position:35% 45%">
+        <img src="img/gift-newhome.jpg" alt="A young family hanging the framed keepsake in their new home" loading="lazy" style="object-position:50% 35%">
+        <div class="hdots" role="tablist" aria-label="Photos"><button class="on" aria-label="Photo 1"></button><button aria-label="Photo 2"></button><button aria-label="Photo 3"></button><button aria-label="Photo 4"></button><button aria-label="Photo 5"></button></div>
+        <span class="vtag">Illustration</span>
+      </div>
+      <div class="hero-prod"><img src="img/product-frame-sq.jpg" alt="The framed keepsake: a photo of the note in the Wall beside the hand-copied card"><span class="hand">what arrives</span></div>
+      <div class="hero-card"><img src="img/qr-card-small.png" alt="The keepsake card with a code that plays the video"></div>
+    </div>
+  </div>
+</header>
+
+
+<div class="strip"><div class="wrap">
+  <div><span class="si"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 20l4-1 11-11-3-3L5 16z"/></svg></span><b>You write it</b><small>a blessing, a prayer, a few words</small></div>
+  <div><span class="si"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="8" height="6" rx="1"/><rect x="13" y="4" width="8" height="6" rx="1"/><rect x="7" y="13" width="10" height="7" rx="1"/><path d="M15 15.5l3-1" stroke-linecap="round"/></svg></span><b>We carry it to the Wall</b><small>and film the moment for you</small></div>
+  <div><span class="si"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="3" width="16" height="18" rx="1.5"/><rect x="8" y="7" width="8" height="10"/></svg></span><b>It comes home to them</b><small>framed, ready to hang</small></div>
+</div></div>
+
+<section class="arrives">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <h2>What arrives from Jerusalem</h2>
+      <p>A photo of the Wall where their note was placed, beside their words, hand-copied on deckled cotton paper. Framed under glass, ready to hang.</p>
+    </div>
+    <div class="arr-grid rv">
+      <figure class="big"><img src="img/gift-dinner.jpg" alt="A grandmother holding up the framed keepsake at a family dinner" loading="lazy" style="object-position:40% 38%"><figcaption class="hand">and this moment</figcaption></figure>
+      <figure><img src="img/home-frame-shelf.jpg" alt="The olive wood framed keepsake on a shelf at home" loading="lazy" style="object-position:50% 49%"><figcaption class="hand">their words, framed</figcaption><span class="rtag">Illustration</span></figure>
+      <figure><img src="img/home-card-table.jpg" alt="The keepsake card with a code that plays the video, standing on a side table" loading="lazy" style="object-position:50% 63%"><figcaption class="hand">scan to watch the moment</figcaption><span class="rtag">Illustration</span></figure>
+    </div>
+    <div class="unique rv">
+      <div class="u-head"><span class="hand">truly unique</span><h3>Made for them, and only for them</h3></div>
+      <ul>
+        <li><b>Their words, by hand</b><span>Copied in ink from what you write, never printed.</span></li>
+        <li><b>Their own day at the Wall</b><span>The real date it was placed, in Hebrew and English.</span></li>
+        <li><b>Their own video</b><span>Filmed for them, with their names on it.</span></li>
+      </ul>
+    </div>
+    <div class="arr-list rv"><div class="list list4">
+        <div><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="3" width="16" height="18" rx="1"/><rect x="7" y="6" width="10" height="9"/></svg></span><p><b>A real keepsake</b><span>A photo of the Wall and their hand-copied card in a double mat, in a solid wood frame. Or choose Holy Land olive wood.</span></p></div>
+        <div><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h2v2h-2zM18 18h2v2h-2zM14 18h2M18 14h2"/></svg></span><p><b>The moment, on video</b><span>A small keepsake card comes with the frame. Scan its code to watch their note being placed.</span></p></div>
+        <div><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7h16v12H4z"/><path d="m4 7 8 6 8-6"/></svg></span><p><b>A card with your message</b><span>So they know who sent it, and why.</span></p></div>
+        <div><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 12h4l3-7 4 14 3-7h4"/></svg></span><p><b>Updates by email</b><span>You get the video first, the day your note is placed, then tracking for the frame.</span></p></div>
+      </div>
+    <div style="text-align:center;margin-top:34px" class="rv"><a class="btn" href="#build" data-cta="arrives">Create yours <span class="arr">→</span></a></div>
+  </div>
+</section>
+
+<section class="vid" id="video">
+  <div class="wrap">
+    <div class="vid-head rv">
+      <div>
+        <div class="eyebrow">Included with every note</div>
+        <h2>Their own video <span class="hand">from the Western Wall</span></h2>
+      </div>
+      <p>We film their note going into the stones and edit it just for them, with their names and the date in Hebrew and English. It arrives by email the day it's placed, and the card in the box plays it again whenever they want.</p>
+    </div>
+    <div class="vid-row rv">
+      <figure><img src="img/vid-1-scan.jpg" alt="A phone scanning the code on the keepsake card at the kitchen table" loading="lazy"><span class="rtag">Sample</span><figcaption><b>1</b><span>They scan the card</span></figcaption></figure>
+      <figure><img src="img/vid-2-open.jpg?v=2" alt="A grandmother on her sofa opening her personal video on her phone" loading="lazy"><span class="rtag">Sample</span><figcaption><b>2</b><span>Their video opens</span></figcaption></figure>
+      <figure><img src="img/vid-3-together.jpg" alt="A grandmother moved to tears watching the video with her daughter, the framed keepsake in its box" loading="lazy"><span class="rtag">Sample</span><figcaption><b>3</b><span>They watch it together</span></figcaption></figure>
+    </div>
+    <div class="vid-foot rv">
+      <ul>
+        <li>Edited with their names</li>
+        <li>Hebrew and English date</li>
+        <li>Sent by email the same day</li>
+        <li>Easy to share with family</li>
+      </ul>
+      <a class="btn" href="#build" data-cta="video">Write their note <span class="arr">→</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="how" id="how">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <h2>Two minutes for you. A keepsake from Jerusalem for them.</h2>
+      <p>Three easy steps, from your words to their wall.</p>
+    </div>
+    <div class="steps">
+      <div class="step rv">
+        <div class="pic"><img src="img/how-1-write.jpg" alt="Writing the blessing on a phone at the kitchen table" loading="lazy"><span class="num">1</span></div>
+        <div class="txt"><h3>You write the note</h3><p>Choose a blessing, write it on screen, or upload a photo of your own handwriting. It takes about two minutes.</p></div>
+      </div>
+      <div class="step rv">
+        <div class="pic"><div class="wallvid"><img src="img/how-2-wall.jpg" alt="A small folded note being pushed into a crack in the Western Wall" loading="lazy" style="width:100%;height:100%;object-fit:cover"><span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l13-7.5z"/></svg></span><div class="tag">You receive your own video of this moment</div></div><span class="num">2</span></div>
+        <div class="txt"><h3>We place it in the Kotel</h3><p>Your note is copied by hand, folded, and placed between the stones of the Western Wall in Jerusalem within 14 days. We film the moment and send you the video.</p></div>
+      </div>
+      <div class="step rv">
+        <div class="pic"><img src="img/how-3-arrives.jpg" alt="Lifting the framed keepsake out of its gift box, the video card on the tissue paper" loading="lazy"><span class="num">3</span></div>
+        <div class="txt"><h3>It arrives framed</h3><p>Their words and a photo of the Wall arrive framed at the door, with the date in Hebrew and English, plus a small card whose code plays the video.</p></div>
+      </div>
+    </div>
+    <div class="timing rv">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M3 11h18M12 7v13M12 7c-1.5-3-5-3.5-5-1.2C7 7 12 7 12 7Zm0 0c1.5-3 5-3.5 5-1.2C17 7 12 7 12 7Z"/></svg>
+      <div><b>Giving it on a date?</b> The framed keepsake arrives in about 3 weeks. We email you a printable gift card the moment you order, so there's something to hand over today.</div>
+    </div>
+  </div>
+</section>
+
+<section class="why" id="why">
+  <div class="wrap">
+    <div class="sec-head rv" id="occasions">
+      <h2>For words too big for a card</h2>
+      <p>Some words are too big for a birthday card. These are the moments people bring to the Wall.</p>
+    </div>
+    <div class="why-grid rv">
+      <div class="why-c"><span class="why-k">A milestone birthday</span><p class="hand">She has everything. But she has never had her name in the Western Wall.</p></div>
+      <div class="why-c"><span class="why-k">Far from someone who's struggling</span><p class="hand">When you can't be there, a way to say: I'm with you, from Jerusalem.</p></div>
+      <div class="why-c"><span class="why-k">A home, a wedding, a new baby</span><p class="hand">The first thing on their new wall should be a blessing.</p></div>
+    </div>
+    
+
+    <div class="reviews" id="reviews" hidden>
+      <div class="sec-head" style="margin-top:70px"><h2>Kind words from our families</h2><p>Every review is from a customer who received their gift.</p></div>
+      <div class="rev-grid" id="revGrid"></div>
+    </div>
+  </div>
+</section>
+
+<section class="custom" id="custom">
+  <div class="wrap">
+    <div class="photo rv"><img src="img/note-stones.jpg" alt="A folded paper note tucked between ancient limestone blocks" loading="lazy"></div>
+    <div class="rv">
+      <div class="eyebrow">The Western Wall · The Kotel · Jerusalem</div>
+      <h2>People have sent their prayers here for 300 years</h2>
+      <p>The Western Wall, the Kotel in Hebrew, is the last standing part of the wall that surrounded the Temple Mount in Jerusalem, built over 2,000 years ago. It is the holiest place of prayer in Judaism, and people of every faith come to stand before its stones.</p>
+      <p>Close to 300 years ago, a rabbi who could not make the journey wrote his prayer on paper and sent it with his students to be placed in the Wall. The custom grew from there. Today more than a million notes are tucked between the stones every year, in every language.</p>
+      <p>Twice a year, before Passover and Rosh Hashanah, the notes are gently gathered without being read, and buried on the Mount of Olives, the way sacred writing is laid to rest. Your note becomes part of that tradition.</p>
+      <blockquote class="cq">"Pray for the peace of Jerusalem: they shall prosper that love thee."<small>Psalm 122:6 · Jews, Christians and people of every faith are welcome to send a note.</small></blockquote>
+      <div class="facts">
+        <div><b>2,000+</b><span>years old</span></div>
+        <div><b>1M+</b><span>notes a year</span></div>
+        <div><b>2×</b><span>a year, gathered unread</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="promise" id="promise">
+  <div class="wrap">
+    <div class="rv">
+      <h2>Made with faith and love. <span class="hand">One note at a time.</span></h2>
+      <p>For centuries, people have placed their prayers between the stones of the Western Wall. We carry that tradition with care, and treat every note as if it were our own.</p>
+      <div class="pnote">
+        <figure><img src="img/note-stones.jpg" alt="A folded note between the stones of the Western Wall" loading="lazy"></figure>
+        <div>
+          <p class="psig">"Every note gets the same care we'd give our own family's."</p>
+          <a class="btn btn-light" href="#build" data-cta="promise">Write their note <span class="arr">→</span></a>
+        </div>
+      </div>
+    </div>
+    <div class="pgrid rv">
+      <div class="pcard"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg><b>Placed and filmed, or refunded</b><span>If your note isn't placed and filmed within 14 days, you get every dollar back.</span></div>
+      <div class="pcard"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg><b>Private by default</b><span>Your words are read only to copy them. Never shared, never used in ads.</span></div>
+      <div class="pcard"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 20l4-1 11-11-3-3L5 16z"/></svg><b>Copied by hand</b><span>Every note is written out by hand before it's placed. No printers at the Wall.</span></div>
+      <div class="pcard"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.6-7 10-7 10z"/></svg><b>With respect for the place</b><span>We film modestly, without the faces of people praying.</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="who" id="who">
+  <div class="wrap">
+    <div class="photo rv"><img src="img/hand-note.jpg" alt="A hand placing a folded note between the stones" loading="lazy"><span class="ill">Illustration</span></div>
+    <div class="rv">
+      <div class="eyebrow">Who carries your note</div>
+      <h2>A small team in Israel, minutes from the Wall</h2>
+      <p>We copy every note by hand, fold it, and carry it to the Western Wall ourselves. Then we film the moment, quietly and modestly, and send the video to you.</p>
+      <p>We read your words only to copy them. We never share them, and never use them in ads.</p>
+      <a class="btn" href="#build" data-cta="who">Write their note <span class="arr">→</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="build" id="build">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <h2>Write your note for the Western Wall</h2>
+      <p>Watch it come together on the right. This is what will hang on their wall.</p>
+    </div>
+    <div class="builder">
+      <div class="panel">
+        <div class="madlib">
+          <span class="ml-lead">This is for</span>
+          <input class="blank" id="recip" placeholder="Grandma Ruth" maxlength="40" autocomplete="off" aria-label="Name on the card">
+          <span class="ml-lead">with love from</span>
+          <input class="blank" id="from" placeholder="Sarah & the kids" maxlength="40" autocomplete="off" aria-label="From">
+        </div>
+
+        <div class="part">
+          <div class="part-h"><h3>What's the moment?</h3><span class="hand">we'll suggest the words</span></div>
+          <div class="occs" id="occChips"></div>
+        </div>
+
+        <div class="part">
+          <div class="part-h"><h3>Pick the words</h3><span class="hand">or make them yours</span></div>
+          <div class="ways" role="tablist">
+            <button class="tab on" data-m="ready"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 4h14v16H5z"/><path d="M8 9h8M8 12.5h8M8 16h5"/></svg><b>Blessing</b><small>fastest</small></button>
+            <button class="tab" data-m="draw"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 20l4-1 11-11-3-3L5 16z"/></svg><b>Write</b><small>on screen</small></button>
+            <button class="tab" data-m="upload"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="6" width="18" height="13" rx="2"/><circle cx="12" cy="12.5" r="3.2"/><path d="M8 6l1.5-2h5L16 6"/></svg><b>Photo</b><small>your handwriting</small></button>
+          </div>
+          <div class="pane on" id="p-ready">
+            <div class="blessings" id="blessings"></div>
+            <div class="own">
+              <label class="f" for="blessing">✎ Change any word. It's yours.</label>
+              <textarea class="lined" id="blessing" maxlength="260"></textarea>
+            </div>
+            <div class="signwrap">
+              <span class="hand">sign it (optional)</span>
+              <div class="sigbox" id="sigbox"><canvas id="sig"></canvas><div class="hint" id="sighint">your signature</div></div>
+              <button class="mini" id="sigClear" type="button">clear</button>
+            </div>
+          </div>
+          <div class="pane" id="p-draw">
+            <div class="padbox" id="padbox"><canvas id="guides"></canvas><canvas id="pad"></canvas><div class="hint" id="padhint">Write your note here</div></div>
+            <div class="padtools"><button class="mini" id="undo" type="button">Undo</button><button class="mini" id="clear" type="button">Start over</button></div>
+          </div>
+          <div class="pane" id="p-upload">
+            <label class="drop" id="drop"><input type="file" id="file" accept="image/*" hidden>
+              <span id="dropInner" style="display:contents"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 16V4M7 9l5-5 5 5"/><path d="M4 16v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3"/></svg><b>Add a photo of your note</b><span class="mini" style="text-decoration:none">Write it on any paper, snap it, drop it here. We copy your handwriting by hand.</span></span>
+            </label>
+          </div>
+          <label class="toggle"><input type="checkbox" id="priv"><span class="sw"></span><span><b>Keep it between you and the Wall</b><span>The card says a prayer was placed, without your words.</span></span></label>
+          <label class="toggle"><input type="checkbox" id="star" checked><span class="sw"></span><span><b>Star of David on the card</b><span>Turn off for a simple dot instead.</span></span></label>
+        </div>
+
+        <div class="part">
+          <div class="part-h"><h3>Choose the gift</h3><span class="hand">free shipping on all</span></div>
+          <div class="pkgs" id="pkgs">
+            <button class="pkg" data-p="card"><img src="img/card-closeup.jpg" alt="" loading="lazy"><span class="pk-t"><b>Note and Video</b><small>Their personal video, plus their card mailed flat</small></span><span class="pr">$39</span><span class="ck"></span></button>
+            <button class="pkg on" data-p="framed"><span class="badge">Our pick</span><img src="img/product-frame.jpg" alt="" loading="lazy"><span class="pk-t"><b>Framed Keepsake</b><small>Framed keepsake plus their personal video</small></span><span class="pr">$129</span><span class="ck"></span></button>
+            <button class="pkg" data-p="olive"><img src="img/gift-memory.jpg" alt="" loading="lazy"><span class="pk-t"><b>Olive Wood Keepsake</b><small>Holy Land olive wood, plus their personal video</small></span><span class="pr">$159</span><span class="ck"></span></button>
+          </div>
+
+          <div class="tline">
+            <div><b>Today</b><span>Printable gift card in your inbox</span></div>
+            <div><b>Within 14 days</b><span>Placed in the Wall, video emailed</span></div>
+            <div><b>About 3 weeks</b><span>The keepsake at their door, tracked</span></div>
+          </div>
+        </div>
+
+        <div class="summary">
+          <div class="tot"><span id="sumName">Framed Keepsake</span><b id="total">$129</b></div>
+          <button class="btn" id="checkout" data-cta="builder">Next: delivery <span class="arr">→</span></button>
+        </div>
+        <div class="reassure">
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></svg>Placed and filmed, or a full refund</span>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>Your words stay private</span>
+        </div>
+      </div>
+      <div class="preview">
+        <div class="frame"><div class="mat"><canvas id="print" width="1600" height="1000"></canvas></div></div>
+        <div class="prev-cap"><span id="prevCap">Live preview · 18x11 in, solid wood frame</span><span class="hand">copied by hand</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="faq" id="faq">
+  <div class="wrap">
+    <h2 class="rv">Questions, answered</h2>
+    <details><summary>Is my note really placed in the Western Wall?</summary><p>Yes. Every note is placed by hand in Jerusalem and filmed. You receive your video by email, and the code on the small card that comes with the frame opens it too. If we can't place and film your note within 14 days, we refund you in full.</p></details>
+    <details><summary>Can someone who isn't Jewish send a note?</summary><p>Yes. People of every faith place notes at the Wall, and every note gets the same care.</p></details>
+    <details><summary>Who are you?</summary><p>A small team in Israel, minutes from the Western Wall. We copy each note by hand, place it, and film it ourselves. Write to us any time at hello@westernwallgifts.com.</p></details>
+    <details><summary>What happens to my note after it is placed?</summary><p>It stays between the stones with all the other prayers. Twice a year, before Passover and Rosh Hashanah, the notes in the Wall are gathered without being read and buried on the Mount of Olives, as is the custom for sacred writing.</p></details>
+    <details><summary>When will the gift arrive?</summary><p>Notes are placed within 14 days. The keepsake ships after placement and arrives in about 3 weeks from your order. You get a printable gift card by email right away, to give on the day.</p></details>
+    <details><summary>Who reads my note?</summary><p>Only the person who copies it by hand. Your words are never shared or used in marketing. If you turn on "Keep it between you and the Wall", the card says a prayer was placed, without your words.</p></details>
+    <details><summary>Can I write in Hebrew, or in my own handwriting?</summary><p>Yes. Write in any language, on screen or on paper. Upload a photo of your note and we'll copy it by hand onto the card.</p></details>
+    <details><summary>What size is it, and what is the frame made of?</summary><p>The Framed Keepsake is about 18 x 11 inches, in a solid wood frame with a double mat and real glass, ready to hang or stand on a shelf. The Olive Wood Keepsake is the same piece in a frame of olive wood from the Holy Land.</p></details>
+    <details><summary>Can I send it straight to someone else?</summary><p>Yes. At checkout choose "Ship to them" and add their address. We'll include a card with your name and message.</p></details>
+    <details><summary>What if something goes wrong with my order?</summary><p>Write to us and we'll make it right. A damaged frame is replaced free, and our placement promise is backed by a full refund.</p></details>
+  </div>
+</section>
+
+<section class="final">
+  <img src="img/gift-family-wall.jpg" alt="Three generations looking at the framed keepsake just hung in their living room" loading="lazy">
+  <div class="wrap">
+    <h2>You can't be in Jerusalem. Your words can.</h2>
+    <p>Send them to the place people have prayed for centuries, and let them come home to someone you love.</p>
+    <a class="btn light" href="#build" data-cta="final">Start their gift <span class="arr">→</span></a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap"><span>© 2026 Written in Jerusalem · Lifestyle photos on this page are illustrations, not customers</span><span>Questions? hello@westernwallgifts.com</span></div>
+</footer>
+
+<div class="mbar" id="mbar"><div><small id="mbName">Framed Keepsake, free shipping</small><b id="mbPrice">$129</b></div><a class="btn" href="#build" data-cta="mbar">Write their note</a></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="coTitle">
+  <div class="sheet" style="position:relative">
+    <button class="x" id="close" aria-label="Close">×</button>
+    <div class="l">
+      <h3 id="coTitle">Almost there</h3>
+      <div class="sub">Two quick things, then payment.</div>
+      <div class="fld"><label class="f" for="email">Your email (we send the video and gift card here)</label><input class="inp" id="email" type="email" placeholder="you@example.com" autocomplete="email" inputmode="email"></div>
+      <div class="fld seg" id="shipSeg">
+        <button class="on" data-s="them"><b>Ship to them</b><small>We include your card</small></button>
+        <button data-s="me"><b>Ship to me</b><small>I'll give it in person</small></button>
+      </div>
+      <p class="mini-note">You'll add the shipping address at payment. Your printable gift card is emailed right away.</p>
+      <label class="check"><input type="checkbox" id="xp"> Add express placement, within 5 days (+$15)</label>
+    </div>
+    <div class="r">
+      <div class="mini-prev"><div class="m"><img id="miniImg" alt="Your print"></div></div>
+      <div id="lines"></div>
+      <button class="btn wide" id="pay" style="margin-top:18px">Continue to secure payment</button>
+      <div class="secure"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>Secure payment with PayPal or card</div>
+      <p class="refund">Not placed and filmed within 14 days? 100% back to your original payment. Frame arrives damaged? Send a photo and we replace it free.</p>
+      <div class="paynote" id="paynote">Preview: payments open at launch. Your note was not sent.</div>
+    </div>
+  </div>
+</div>
+
+<script>
+(() => {
+  const $ = id => document.getElementById(id);
+  const PW = 1600, PH = 1000;
+  const PRICES = { card: [39, 'Note and Video'], framed: [129, 'Framed Keepsake'], olive: [159, 'Olive Wood Keepsake'] };
+  const CAPS = { card: 'Their card, mailed flat with the video link', framed: 'Live preview · 18x11 in, solid wood frame', olive: 'Live preview · 18x11 in, Holy Land olive wood' };
+  const S = { occ: null, method: 'ready', pkg: 'framed', ship: 'them' };
+
+  // ---------- occasions and starting words
+  const OCC = {
+    'For Mom': ["May your days be long and full of light, and may you always feel how deeply you are loved.", "Thank you for everything you are. May God bless you with health, joy and peace."],
+    'For Dad': ["May you be blessed with strength, good health and many happy years surrounded by those who love you.", "For everything you gave us. May every day bring you peace and pride."],
+    'New home': ["May this home be filled with light, laughter and peace. May every guest feel welcome and every day here be a blessing.", "May your new home be a place of love, rest and good health."],
+    'In memory': ["In loving memory. May their memory be a blessing, and may those who miss them find comfort.", "Forever in our hearts. May you rest in peace."],
+    'Healing': ["Praying for strength, comfort and peace, and for the warmth of those who love you."],
+    'Wedding': ["May your love grow deeper with every year, and may your home be built on kindness, faith and joy."],
+    'New baby': ["Welcome to the world, little one. May you grow in health, wisdom and kindness, surrounded by love."],
+    'For family': ["May our family always be blessed with love, health and each other."],
+    'Peace of Jerusalem': ["Pray for the peace of Jerusalem: they shall prosper that love thee."],
+    'A blessing': ["The Lord bless thee, and keep thee: the Lord make his face shine upon thee, and give thee peace.", "The Lord is my shepherd; I shall not want. May His goodness and mercy follow you all the days of your life."]
+  };
+  const _vk = (new URLSearchParams(location.search).get('for') || (location.hash.match(/for=(\w+)/) || [])[1] || '').toLowerCase();
+  const ORDER = _vk === 'holyland'
+    ? ['A blessing', 'Peace of Jerusalem', 'For Mom', 'For Dad', 'New home', 'Healing', 'In memory', 'Wedding', 'New baby', 'For family']
+    : ['For Mom', 'For Dad', 'New home', 'Wedding', 'New baby', 'Healing', 'In memory', 'For family', 'Peace of Jerusalem'];
+  const OIMG = { 'A blessing': 'img/gift-blessing.jpg', 'For Mom': 'img/gift-grandma.jpg', 'For Dad': 'img/gift-family-wall.jpg', 'New home': 'img/gift-newhome.jpg', 'In memory': 'img/gift-memory.jpg', 'For family': 'img/gift-dinner.jpg' };
+  const OICO = {
+    'Wedding': '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="9" cy="14" r="5"/><circle cx="15" cy="14" r="5"/><path d="M10 4l2 3 2-3"/></svg>',
+    'New baby': '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="10" r="5"/><path d="M7 21c1-3 3-4.5 5-4.5S16 18 17 21M10 9.5h.01M14 9.5h.01"/></svg>',
+    'Healing': '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg>',
+    'Peace of Jerusalem': '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 20V11a8 8 0 0 1 16 0v9z"/><path d="M4 20h16M9 20v-5a3 3 0 0 1 6 0v5"/></svg>',
+    'A blessing': '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 6c-2-1.5-5-2-8-1.5v13c3-.5 6 0 8 1.5 2-1.5 5-2 8-1.5v-13c-3-.5-6 0-8 1.5z"/><path d="M12 6v13"/></svg>'
+  };
+  const OLABEL = { 'For family': 'Family', 'Peace of Jerusalem': 'Jerusalem', 'A blessing': 'Blessing' };
+  ORDER.forEach(name => {
+    const b = document.createElement('button'); b.type = 'button'; b.className = 'occ-b chip'; b.dataset.occ = name;
+    b.innerHTML = `<span class="ph">${OIMG[name] ? `<img src="${OIMG[name]}" alt="">` : OICO[name]}</span>${OLABEL[name] || name}`;
+    b.onclick = () => setOcc(name); $('occChips').appendChild(b);
+  });
+  function setOcc(name, scroll) {
+    S.occ = name;
+    document.querySelectorAll('.chip').forEach(c => c.classList.toggle('on', c.dataset.occ === name));
+    const list = OCC[name] || [];
+    $('blessings').textContent = '';
+    list.forEach((t, i) => {
+      const b = document.createElement('button'); b.type = 'button'; b.className = 'bl' + (i === 0 ? ' on' : ''); b.textContent = t;
+      b.onclick = () => { document.querySelectorAll('.bl').forEach(x => x.classList.toggle('on', x === b)); $('blessing').value = t; S.edited = false; schedule(); };
+      $('blessings').appendChild(b);
+    });
+    if (list[0] && !S.edited) $('blessing').value = list[0];
+    if (scroll) document.getElementById('build').scrollIntoView({ behavior: 'smooth' });
+    schedule();
+  }
+  document.querySelectorAll('.occ-card').forEach(c => c.onclick = () => setOcc(c.dataset.occ, true));
+  document.querySelectorAll('[data-occ-link]').forEach(a => a.addEventListener('click', () => setOcc(a.dataset.occLink)));
+
+  // ---------- tabs
+  document.querySelectorAll('.tab').forEach(t => t.onclick = () => {
+    S.method = t.dataset.m;
+    document.querySelectorAll('.tab').forEach(x => x.classList.toggle('on', x === t));
+    document.querySelectorAll('.pane').forEach(p => p.classList.toggle('on', p.id === 'p-' + S.method));
+    pad.size(); sig.size(); schedule();
+  });
+
+  // ---------- packages
+  document.querySelectorAll('.pkg').forEach(p => p.onclick = () => {
+    S.pkg = p.dataset.p; document.querySelectorAll('.pkg').forEach(x => x.classList.toggle('on', x === p));
+    const [n, nm] = PRICES[S.pkg]; $('total').textContent = '$' + n; $('sumName').textContent = nm; $('mbName').textContent = nm + ', free shipping'; $('mbPrice').textContent = '$' + n;
+    document.querySelector('.preview .frame').classList.toggle('olive', S.pkg === 'olive'); $('prevCap').textContent = CAPS[S.pkg]; schedule();
+  });
+
+  // ---------- stroke pads
+  function makePad(boxId, canvasIds, hintId, opts) {
+    const box = $(boxId), cvs = canvasIds.map($), ctx = cvs[cvs.length - 1].getContext('2d'), hint = $(hintId);
+    const strokes = []; let cur = null, bw = 0, bh = 0, dpr = 1, width = opts.width;
+    function size() {
+      const r = box.getBoundingClientRect(); if (!r.width) return;
+      dpr = Math.min(window.devicePixelRatio || 1, 3); bw = r.width; bh = r.height;
+      cvs.forEach(c => { c.width = Math.round(bw * dpr); c.height = Math.round(bh * dpr); });
+      if (opts.guides) { const g = cvs[0].getContext('2d'); g.setTransform(dpr, 0, 0, dpr, 0, 0); g.strokeStyle = '#efede9';
+        for (let i = 1; i <= 5; i++) { const y = Math.round(bh * (.08 + i * .84 / 6)) + .5; g.beginPath(); g.moveTo(bw * .05, y); g.lineTo(bw * .95, y); g.stroke(); } }
+      redraw();
+    }
+    function redraw() { ctx.setTransform(dpr, 0, 0, dpr, 0, 0); ctx.clearRect(0, 0, bw, bh);
+      strokes.forEach(s => drawStroke(ctx, s, bw, 0, 0, '#1E2CA8')); hint.style.opacity = strokes.length ? 0 : 1; }
+    const pt = e => { const r = box.getBoundingClientRect(); return { x: (e.clientX - r.left) / bw, y: (e.clientY - r.top) / bw, t: e.timeStamp, p: e.pressure }; };
+    function w(prev, p, type) {
+      if (type === 'pen' && p.p > 0) return width * (.45 + p.p * 1.1);
+      if (!prev) return width;
+      const v = Math.hypot(p.x - prev.x, p.y - prev.y) / Math.max(1, p.t - prev.t) * 1000;
+      return prev.w + (width * Math.max(.6, Math.min(1.25, 1.3 - v * .35)) - prev.w) * .35;
+    }
+    box.addEventListener('pointerdown', e => { e.preventDefault(); box.setPointerCapture(e.pointerId);
+      const p = pt(e); p.w = w(null, p, e.pointerType); cur = { pts: [p], type: e.pointerType }; strokes.push(cur); redraw(); });
+    box.addEventListener('pointermove', e => { if (!cur) return;
+      for (const ev of (e.getCoalescedEvents ? e.getCoalescedEvents() : [e])) {
+        const p = pt(ev), l = cur.pts[cur.pts.length - 1]; if (Math.hypot(p.x - l.x, p.y - l.y) < .0015) continue;
+        p.w = w(l, p, cur.type); cur.pts.push(p); }
+      redraw(); schedule(); });
+    const end = () => { if (cur) { cur = null; schedule(); } };
+    ['pointerup', 'pointercancel', 'pointerleave'].forEach(t => box.addEventListener(t, end));
+    new ResizeObserver(size).observe(box);
+    return { strokes, redraw, size, clear: () => { strokes.length = 0; redraw(); schedule(); }, undo: () => { strokes.pop(); redraw(); schedule(); } };
+  }
+  function drawStroke(ctx, s, scale, ox, oy, color) {
+    const pts = s.pts; ctx.fillStyle = ctx.strokeStyle = color || '#1f2433'; ctx.lineCap = ctx.lineJoin = 'round';
+    if (pts.length === 1) { ctx.beginPath(); ctx.arc(ox + pts[0].x * scale, oy + pts[0].y * scale, pts[0].w * scale / 2, 0, 7); ctx.fill(); return; }
+    for (let i = 1; i < pts.length; i++) {
+      const a = pts[i - 1], b = pts[i], c = pts[i + 1] || b;
+      ctx.lineWidth = (a.w + b.w) / 2 * scale; ctx.beginPath();
+      ctx.moveTo(ox + (i === 1 ? a.x : (a.x + b.x) / 2) * scale, oy + (i === 1 ? a.y : (a.y + b.y) / 2) * scale);
+      ctx.quadraticCurveTo(ox + b.x * scale, oy + b.y * scale, ox + (b.x + c.x) / 2 * scale, oy + (b.y + c.y) / 2 * scale);
+      ctx.stroke();
+    }
+  }
+  function bounds(strokes) {
+    let x0 = 1e9, y0 = 1e9, x1 = -1e9, y1 = -1e9;
+    strokes.forEach(s => s.pts.forEach(p => { x0 = Math.min(x0, p.x - p.w); y0 = Math.min(y0, p.y - p.w); x1 = Math.max(x1, p.x + p.w); y1 = Math.max(y1, p.y + p.w); }));
+    return strokes.length ? { x0, y0, x1, y1 } : null;
+  }
+  function drawFit(ctx, strokes, bx, by, bw, bh, maxScale) {
+    const b = bounds(strokes); if (!b) return false;
+    const s = Math.min(bw / (b.x1 - b.x0), bh / (b.y1 - b.y0), maxScale);
+    const ox = bx + (bw - (b.x1 - b.x0) * s) / 2 - b.x0 * s, oy = by + (bh - (b.y1 - b.y0) * s) / 2 - b.y0 * s;
+    strokes.forEach(st => drawStroke(ctx, st, s, ox, oy)); return true;
+  }
+  const pad = makePad('padbox', ['guides', 'pad'], 'padhint', { width: .006, guides: true });
+  const sig = makePad('sigbox', ['sig'], 'sighint', { width: .007 });
+  $('undo').onclick = pad.undo; $('clear').onclick = pad.clear; $('sigClear').onclick = sig.clear;
+
+  // ---------- upload: quick in-browser clean-up for the preview (the final is copied by hand)
+  let uploadInk = null;
+  $('file').addEventListener('change', e => {
+    const f = e.target.files[0]; if (!f) return;
+    const img = new Image(); img.onload = () => {
+      const s = Math.min(1, 1400 / Math.max(img.width, img.height)), w = Math.round(img.width * s), h = Math.round(img.height * s);
+      const c = document.createElement('canvas'); c.width = w; c.height = h; const x = c.getContext('2d'); x.drawImage(img, 0, 0, w, h);
+      const bg = document.createElement('canvas'); bg.width = Math.max(8, w >> 4); bg.height = Math.max(8, h >> 4);
+      const bx = bg.getContext('2d'); bx.filter = 'blur(2px)'; bx.drawImage(c, 0, 0, bg.width, bg.height);
+      const big = document.createElement('canvas'); big.width = w; big.height = h; const gx = big.getContext('2d');
+      gx.imageSmoothingQuality = 'high'; gx.drawImage(bg, 0, 0, w, h);
+      const d = x.getImageData(0, 0, w, h), g = gx.getImageData(0, 0, w, h), D = d.data, G = g.data;
+      const sw = bg.width, sh = bg.height, SS = bx.getImageData(0, 0, sw, sh).data, lum = new Float32Array(sw * sh);
+      for (let i = 0; i < lum.length; i++) lum[i] = SS[i * 4] * .3 + SS[i * 4 + 1] * .59 + SS[i * 4 + 2] * .11;
+      const sorted = Array.from(lum).sort((a, b) => a - b), bright = sorted[Math.floor(sorted.length * .95)] * .8;
+      const paper = new Uint8Array(sw * sh);
+      for (let yy = 1; yy < sh - 1; yy++) for (let xx = 1; xx < sw - 1; xx++) {
+        let ok = 1; for (let dy = -1; dy <= 1 && ok; dy++) for (let dx = -1; dx <= 1; dx++) if (lum[(yy + dy) * sw + xx + dx] < bright) { ok = 0; break; }
+        paper[yy * sw + xx] = ok;
+      }
+      let x0 = w, y0 = h, x1 = 0, y1 = 0;
+      for (let i = 0, p = 0; i < D.length; i += 4, p++) {
+        const l = D[i] * .3 + D[i + 1] * .59 + D[i + 2] * .11, lb = G[i] * .3 + G[i + 1] * .59 + G[i + 2] * .11 + 1;
+        const onPaper = paper[Math.min(sh - 1, ((p / w | 0) * sh / h) | 0) * sw + Math.min(sw - 1, ((p % w) * sw / w) | 0)];
+        const a = onPaper ? Math.max(0, Math.min(1, (.68 - l / lb) / .16)) : 0;
+        D[i] = 31; D[i + 1] = 36; D[i + 2] = 51; D[i + 3] = a * 255;
+        if (a > .9) { const px = p % w, py = (p / w) | 0; if (px < x0) x0 = px; if (px > x1) x1 = px; if (py < y0) y0 = py; if (py > y1) y1 = py; }
+      }
+      x.putImageData(d, 0, 0);
+      if (x1 > x0) { const m = 20; const cc = document.createElement('canvas'); cc.width = x1 - x0 + 2 * m; cc.height = y1 - y0 + 2 * m;
+        cc.getContext('2d').drawImage(c, x0 - m, y0 - m, cc.width, cc.height, 0, 0, cc.width, cc.height); uploadInk = cc; } else uploadInk = c;
+      const di = $('dropInner'); di.textContent = ''; const t = document.createElement('img'); t.src = URL.createObjectURL(f); di.appendChild(t);
+      const s2 = document.createElement('span'); s2.className = 'mini'; s2.textContent = 'Tap to replace the photo'; di.appendChild(s2);
+      schedule();
+    }; img.src = URL.createObjectURL(f);
+  });
+
+  // ---------- dates (estimated placement date for the preview)
+  function gem(n) {
+    const o = ['', 'א', 'ב', 'ג', 'ד', 'ה', 'ו', 'ז', 'ח', 'ט'], t = ['', 'י', 'כ', 'ל', 'מ', 'נ', 'ס', 'ע', 'פ', 'צ'], h = ['', 'ק', 'ר', 'ש', 'ת', 'תק', 'תר', 'תש', 'תת', 'תתק'];
+    let s = h[Math.floor(n / 100)] || ''; n %= 100; s += n === 15 ? 'טו' : n === 16 ? 'טז' : t[Math.floor(n / 10)] + o[n % 10];
+    return s.length === 1 ? s + '׳' : s.slice(0, -1) + '״' + s.slice(-1);
+  }
+  const HM = { Tishri: 'תשרי', Heshvan: 'חשוון', Kislev: 'כסלו', Tevet: 'טבת', Shevat: 'שבט', 'Adar I': 'אדר א׳', 'Adar II': 'אדר ב׳', Adar: 'אדר', Nisan: 'ניסן', Iyar: 'אייר', Sivan: 'סיוון', Tamuz: 'תמוז', Av: 'אב', Elul: 'אלול' };
+  function hebDate(d) { try { const p = Object.fromEntries(new Intl.DateTimeFormat('en-u-ca-hebrew', { day: 'numeric', month: 'long', year: 'numeric' }).formatToParts(d).map(x => [x.type, x.value]));
+    return `${gem(+p.day)} ${HM[p.month] || p.month} ${gem(+p.year % 1000)}`; } catch (e) { return ''; } }
+  const PDATE = new Date(); PDATE.setHours(12); PDATE.setDate(PDATE.getDate() + 10);
+  const engDate = d => d.toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' });
+
+  // ---------- the print
+  function stone(w, h) {
+    const c = document.createElement('canvas'); c.width = w; c.height = h; const x = c.getContext('2d');
+    let seed = 11; const r = () => (seed = seed * 16807 % 2147483647) / 2147483647;
+    x.fillStyle = '#a3937a'; x.fillRect(0, 0, w, h); const rows = 3, rh = h / rows, bw = w / 3.2;
+    for (let i = 0; i < rows; i++) {
+      let bx = -r() * bw * .7;
+      while (bx < w) {
+        const ww = bw * (.75 + r() * .5), t = Math.round(204 + (r() - .5) * 28);
+        const g = x.createLinearGradient(bx, i * rh, bx + ww * .4, i * rh + rh);
+        g.addColorStop(0, `rgb(${t + 12},${t + 2},${t - 16})`); g.addColorStop(1, `rgb(${t - 8},${t - 18},${t - 36})`);
+        x.fillStyle = g; x.beginPath(); x.roundRect(bx + 2.5, i * rh + 2.5, ww - 5, rh - 5, 7); x.fill();
+        x.fillStyle = 'rgba(255,250,235,.16)'; x.fillRect(bx + 6, i * rh + 5, ww - 12, 3);
+        for (let k = 0; k < 900; k++) { x.fillStyle = `rgba(${r() < .55 ? '80,62,38' : '255,252,240'},${r() * .07})`; x.beginPath(); x.arc(bx + r() * ww, i * rh + r() * rh, .5 + r() * 2.4, 0, 7); x.fill(); }
+        for (let k = 0; k < 3; k++) { x.strokeStyle = 'rgba(70,55,35,.18)'; x.lineWidth = 1; x.beginPath(); let px = bx + r() * ww, py = i * rh + r() * rh; x.moveTo(px, py); for (let q = 0; q < 5; q++) { px += (r() - .5) * 30; py += (r() - .3) * 14; x.lineTo(px, py); } x.stroke(); }
+        bx += ww;
+      }
+    }
+    const cx = w * .57, cy = rh * 2; x.fillStyle = 'rgba(50,40,30,.4)'; x.beginPath(); x.moveTo(cx - 30, cy - 3); x.lineTo(cx + 44, cy - 8); x.lineTo(cx + 46, cy + 10); x.lineTo(cx - 27, cy + 14); x.fill();
+    x.fillStyle = '#f6f3ec'; x.beginPath(); x.moveTo(cx - 33, cy - 8); x.lineTo(cx + 41, cy - 13); x.lineTo(cx + 43, cy + 3); x.lineTo(cx - 30, cy + 8); x.fill();
+    return c;
+  }
+  let STONE = null;
+  const font = (px, wt, fam) => `${wt} ${px}px ${fam || '"Rubik Variable"'}, system-ui, sans-serif`;
+  const isHe = s => /[֐-׿]/.test(s);
+  function wrap(ctx, text, maxW) {
+    const out = []; text.split(/\n/).forEach(par => { let line = ''; par.split(/\s+/).forEach(w => {
+      const t = line ? line + ' ' + w : w; if (ctx.measureText(t).width > maxW && line) { out.push(line); line = w; } else line = t; }); out.push(line); });
+    return out.filter((l, i, a) => l || i < a.length - 1);
+  }
+  function drawBlessing(ctx, text, x, y, w, h) {
+    const he = isHe(text), fam = he ? '"Amatic SC"' : '"Caveat Variable"';
+    let size = 76, lines;
+    for (; size > 22; size -= 2) { ctx.font = font(size, he ? 700 : 500, fam); lines = wrap(ctx, text, w); if (lines.length * size * 1.18 <= h) break; }
+    ctx.fillStyle = '#1f2433'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.direction = he ? 'rtl' : 'ltr';
+    const lh = size * 1.18, top = y + (h - lines.length * lh) / 2 + lh / 2;
+    lines.forEach((l, i) => ctx.fillText(l, x + w / 2, top + i * lh)); ctx.direction = 'ltr';
+  }
+  function placeholder(ctx, t) { ctx.fillStyle = '#b9b6b0'; ctx.font = font(30, 400, '"Caveat Variable"'); ctx.font = font(38, 500, '"Caveat Variable"'); ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(t, 0, 0); }
+  function qr(ctx, x, y, s) {
+    let seed = 5; const r = () => (seed = seed * 16807 % 2147483647) / 2147483647; const n = 21, c = s / n;
+    ctx.fillStyle = '#fff'; ctx.fillRect(x, y, s, s); ctx.fillStyle = '#26282d';
+    const fin = (a, b) => { ctx.fillRect(x + a * c, y + b * c, 7 * c, 7 * c); ctx.fillStyle = '#fff'; ctx.fillRect(x + (a + 1) * c, y + (b + 1) * c, 5 * c, 5 * c); ctx.fillStyle = '#26282d'; ctx.fillRect(x + (a + 2) * c, y + (b + 2) * c, 3 * c, 3 * c); };
+    for (let i = 0; i < n; i++) for (let j = 0; j < n; j++) { const f = (i < 8 && j < 8) || (i > 12 && j < 8) || (i < 8 && j > 12); if (!f && r() < .5) ctx.fillRect(x + i * c, y + j * c, c + .3, c + .3); }
+    fin(0, 0); fin(14, 0); fin(0, 14);
+  }
+  const STONEIMG = new Image(); STONEIMG.onload = () => schedule(); STONEIMG.src = 'img/stone.jpg';
+  let PAPER = null;
+  function paperTex(w, h) {
+    const c = document.createElement('canvas'); c.width = w; c.height = h; const x = c.getContext('2d');
+    x.fillStyle = '#fbf8f1'; x.fillRect(0, 0, w, h);
+    const d = x.getImageData(0, 0, w, h), D = d.data; let seed = 7; const r = () => (seed = seed * 16807 % 2147483647) / 2147483647;
+    for (let i = 0; i < D.length; i += 4) { const n = (r() - .5) * 7; D[i] += n; D[i + 1] += n; D[i + 2] += n; }
+    x.putImageData(d, 0, 0);
+    x.strokeStyle = 'rgba(150,140,120,.10)'; x.lineWidth = 1;
+    for (let k = 0; k < 160; k++) { const px = r() * w, py = r() * h, a = r() * Math.PI, L = 4 + r() * 12; x.beginPath(); x.moveTo(px, py); x.lineTo(px + Math.cos(a) * L, py + Math.sin(a) * L); x.stroke(); }
+    // single vertical fold
+    const g = x.createLinearGradient(w / 2 - 6, 0, w / 2 + 6, 0);
+    g.addColorStop(0, 'rgba(0,0,0,0)'); g.addColorStop(.45, 'rgba(90,80,60,.13)'); g.addColorStop(.55, 'rgba(255,255,255,.5)'); g.addColorStop(1, 'rgba(0,0,0,0)');
+    x.fillStyle = g; x.fillRect(w / 2 - 6, 0, 12, h);
+    return c;
+  }
+  function spaced(ctx, text, x, y, px) { ctx.letterSpacing = px + 'px'; ctx.fillText(text, x + px / 2, y); ctx.letterSpacing = '0px'; }
+  const NOTEIMG = new Image(); NOTEIMG.onload = () => schedule(); NOTEIMG.src = 'img/note-stones.jpg';
+  let MAT = null, CARD = null;
+  function rng(seed) { return () => (seed = seed * 16807 % 2147483647) / 2147483647; }
+  function grain(w, h, base, amt, seed) {
+    const c = document.createElement('canvas'); c.width = w; c.height = h; const x = c.getContext('2d');
+    x.fillStyle = base; x.fillRect(0, 0, w, h); const d = x.getImageData(0, 0, w, h), D = d.data, r = rng(seed);
+    for (let i = 0; i < D.length; i += 4) { const n = (r() - .5) * amt; D[i] += n; D[i + 1] += n; D[i + 2] += n; }
+    x.putImageData(d, 0, 0); return c;
+  }
+  // geometry of the piece (1600 x 1000 = 18 x 11 in)
+  const WIN = { x: 120, y: 120, w: 640, h: 760 };
+  const CD = { x: 870, y: 128, w: 620, h: 744 };
+  function deckle(w, h, seed) {
+    const r = rng(seed), pts = [], step = 3; let prev = 0;
+    const j = () => (prev = prev * .55 + ((r() - .5) * 7 + (r() < .08 ? (r() - .5) * 8 : 0)) * .5);
+    for (let x = 0; x <= w; x += step) pts.push([x, 4 + j()]);
+    for (let y = 0; y <= h; y += step) pts.push([w - 4 + j(), y]);
+    for (let x = w; x >= 0; x -= step) pts.push([x, h - 4 + j()]);
+    for (let y = h; y >= 0; y -= step) pts.push([4 + j(), y]);
+    return pts;
+  }
+  const DECKLE = deckle(CD.w, CD.h, 9);
+  function cardPath(ctx) { ctx.beginPath(); DECKLE.forEach((p, i) => i ? ctx.lineTo(p[0], p[1]) : ctx.moveTo(p[0], p[1])); ctx.closePath(); }
+  function scriptLines(ctx, text, maxW, h) {
+    let size = 66, lines;
+    for (; size > 24; size -= 2) { ctx.font = `400 ${size}px "Great Vibes", cursive`; lines = wrap(ctx, text, maxW); if (lines.length * size * 1.16 <= h) break; }
+    return { size, lines };
+  }
+  function compose(ctx) {
+    const W = PW, H = PH, priv = $('priv').checked, star = $('star').checked;
+    // mat
+    if (!MAT) MAT = grain(W, H, '#f4f0e7', 5, 3);
+    ctx.drawImage(MAT, 0, 0);
+    // photo window with a bevelled cut
+    ctx.fillStyle = '#fbf9f3'; ctx.fillRect(WIN.x - 10, WIN.y - 10, WIN.w + 20, WIN.h + 20);
+    ctx.fillStyle = '#e6e0d3'; ctx.fillRect(WIN.x - 3, WIN.y - 3, WIN.w + 6, WIN.h + 6);
+    if (NOTEIMG.complete && NOTEIMG.naturalWidth) {
+      const s = Math.max(WIN.w / NOTEIMG.naturalWidth, WIN.h / NOTEIMG.naturalHeight), sw = WIN.w / s, sh = WIN.h / s;
+      ctx.drawImage(NOTEIMG, (NOTEIMG.naturalWidth - sw) / 2, (NOTEIMG.naturalHeight - sh) * .45, sw, sh, WIN.x, WIN.y, WIN.w, WIN.h);
+    } else { ctx.fillStyle = '#cdbb9a'; ctx.fillRect(WIN.x, WIN.y, WIN.w, WIN.h); }
+    const ish = ctx.createLinearGradient(0, WIN.y, 0, WIN.y + 18); ish.addColorStop(0, 'rgba(40,30,20,.28)'); ish.addColorStop(1, 'rgba(40,30,20,0)');
+    ctx.fillStyle = ish; ctx.fillRect(WIN.x, WIN.y, WIN.w, 18);
+    // the card: deckled cotton paper, floated with a soft shadow
+    ctx.save(); ctx.translate(CD.x, CD.y);
+    ctx.shadowColor = 'rgba(70,50,30,.32)'; ctx.shadowBlur = 22; ctx.shadowOffsetX = 6; ctx.shadowOffsetY = 10;
+    ctx.fillStyle = '#f2ead8'; cardPath(ctx); ctx.fill(); ctx.shadowColor = 'transparent';
+    if (!CARD) CARD = grain(CD.w, CD.h, '#f2ead8', 9, 7);
+    ctx.save(); cardPath(ctx); ctx.clip(); ctx.drawImage(CARD, 0, 0);
+    ctx.strokeStyle = 'rgba(150,120,80,.25)'; ctx.lineWidth = 3; cardPath(ctx); ctx.stroke(); ctx.restore();
+    // gold rule
+    const gold = '#a07c42', ink = '#2e241c', soft = '#5c4c3c', ins = 38;
+    ctx.strokeStyle = gold; ctx.lineWidth = 2; ctx.strokeRect(ins, ins, CD.w - ins * 2, CD.h - ins * 2);
+    const cx = CD.w / 2, boxW = CD.w - 150;
+    ctx.textAlign = 'center'; ctx.textBaseline = 'alphabetic'; ctx.fillStyle = ink;
+    let y;
+    if (priv) {
+      ctx.font = '400 54px "Great Vibes", cursive'; ctx.fillText('A prayer was placed for you', cx, 210); ctx.fillText('at the Western Wall.', cx, 275);
+      ctx.fillStyle = soft; ctx.font = '400 40px "Great Vibes", cursive'; ctx.fillText('The words remain between the stones.', cx, 360); y = 430;
+    } else if (S.method === 'ready') {
+      const text = $('blessing').value.trim() || 'Your words will appear here';
+      const he = isHe(text);
+      if (he) { ctx.direction = 'rtl'; drawBlessing(ctx, text, 75, 90, boxW, 330); ctx.direction = 'ltr'; ctx.textAlign = 'center'; ctx.textBaseline = 'alphabetic'; }
+      else { const { size, lines } = scriptLines(ctx, text, boxW, 330); const lh = size * 1.16, top = 100 + (330 - lines.length * lh) / 2 + size * .8;
+        ctx.fillStyle = ink; lines.forEach((l, i) => ctx.fillText(l, cx, top + i * lh)); }
+      y = 470;
+      if (!drawFit(ctx, sig.strokes, cx - 160, y - 55, 320, 70, 600)) {
+        const from = $('from').value.trim();
+        if (from) { ctx.fillStyle = ink; ctx.font = '400 44px "Great Vibes", cursive'; ctx.fillText('With love, ' + from, cx, y); }
+      }
+    } else if (S.method === 'draw') {
+      if (!drawFit(ctx, pad.strokes, 75, 80, boxW, 380, 700)) { ctx.save(); ctx.translate(cx, 260); placeholder(ctx, 'Your handwriting will appear here'); ctx.restore(); }
+      y = 470;
+    } else {
+      if (uploadInk) { const s = Math.min(boxW / uploadInk.width, 380 / uploadInk.height); ctx.drawImage(uploadInk, cx - uploadInk.width * s / 2, 270 - uploadInk.height * s / 2, uploadInk.width * s, uploadInk.height * s); }
+      else { ctx.save(); ctx.translate(cx, 260); placeholder(ctx, 'Your note will appear here'); ctx.restore(); }
+      y = 470;
+    }
+    // divider
+    const dy = y + 62; ctx.strokeStyle = gold; ctx.lineWidth = 2.2;
+    const gap = star ? 40 : 20;
+    ctx.beginPath(); ctx.moveTo(cx - gap - 120, dy); ctx.lineTo(cx - gap, dy); ctx.moveTo(cx + gap, dy); ctx.lineTo(cx + gap + 120, dy); ctx.stroke();
+    if (star) { ctx.lineWidth = 2.6; [0, 60].forEach(o => { ctx.beginPath(); [0, 120, 240, 360].forEach((a, i) => { const t = (a + o) * Math.PI / 180, px = cx + 22 * Math.sin(t), py = dy - 22 * Math.cos(t); i ? ctx.lineTo(px, py) : ctx.moveTo(px, py); }); ctx.stroke(); }); }
+    else { ctx.fillStyle = gold; ctx.beginPath(); ctx.arc(cx, dy, 5, 0, 7); ctx.fill(); }
+    // names, place, dates
+    ctx.fillStyle = ink; ctx.font = '600 40px "Cormorant", Georgia, serif';
+    const nm = ($('recip').value.trim() || 'Their name').toUpperCase(); spaced(ctx, nm, cx, dy + 78, 5);
+    ctx.fillStyle = soft; ctx.font = '600 20px "Cormorant", Georgia, serif'; spaced(ctx, 'PLACED IN THE WESTERN WALL, JERUSALEM', cx, dy + 118, 3);
+    const en = engDate(PDATE).toUpperCase(), he = hebDate(PDATE);
+    ctx.font = '600 20px "Cormorant", Georgia, serif'; const enW = ctx.measureText(en).width + en.length * 2.5;
+    ctx.font = '500 21px "Rubik Variable", sans-serif'; const heW = ctx.measureText(he).width;
+    const tot = enW + 34 + heW, x0 = cx - tot / 2;
+    ctx.textAlign = 'left'; ctx.font = '600 20px "Cormorant", Georgia, serif'; ctx.letterSpacing = '2.5px'; ctx.fillText(en, x0, dy + 152); ctx.letterSpacing = '0px';
+    ctx.textAlign = 'center'; ctx.fillText('·', x0 + enW + 17, dy + 152);
+    ctx.font = '500 21px "Rubik Variable", sans-serif'; ctx.direction = 'rtl'; ctx.textAlign = 'right'; ctx.fillText(he, x0 + tot, dy + 152); ctx.direction = 'ltr'; ctx.textAlign = 'center';
+    ctx.restore();
+  }
+  const prevCtx = $('print').getContext('2d');
+  let pend = false;
+  function schedule() { if (!pend) { pend = true; requestAnimationFrame(() => { pend = false; render(); }); } }
+  function render() {
+    compose(prevCtx);
+
+  }
+  ['recip', 'from', 'blessing'].forEach(id => $(id).addEventListener('input', schedule));
+  $('blessing').addEventListener('input', () => { S.edited = true; });
+  $('priv').addEventListener('change', schedule); $('star').addEventListener('change', schedule);
+
+  // ---------- checkout
+  function lines() {
+    const [n, name] = PRICES[S.pkg], xp = $('xp').checked ? 15 : 0;
+    const rows = [[name, '$' + n], ['Shipping', 'Free']];
+    if (xp) rows.push(['Express placement', '$15']);
+    rows.push(['Total', '$' + (n + xp), 't']);
+    $('lines').innerHTML = rows.map(r => `<div class="line ${r[2] || ''}"><span>${r[0]}</span><span>${r[1]}</span></div>`).join('');
+  }
+  $('checkout').onclick = () => {
+    $('miniImg').src = $('print').toDataURL('image/jpeg', .8); lines(); $('paynote').classList.remove('on');
+    $('modal').classList.add('on'); document.body.style.overflow = 'hidden';
+  };
+  const close = () => { $('modal').classList.remove('on'); document.body.style.overflow = ''; };
+  $('close').onclick = close; $('modal').addEventListener('click', e => { if (e.target === $('modal')) close(); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') close(); });
+  $('xp').addEventListener('change', lines);
+  document.querySelectorAll('#shipSeg button').forEach(b => b.onclick = () => { S.ship = b.dataset.s; document.querySelectorAll('#shipSeg button').forEach(x => x.classList.toggle('on', x === b)); });
+  $('pay').onclick = () => $('paynote').classList.add('on');
+
+  // ---------- step 2 card: a slow, quiet stone close-up
+  (function wall() {
+    const c = $('wallc'); if (!c) return; const x = c.getContext('2d'), st = stone(1100, 760); let t0 = performance.now();
+    function f(t) { const k = ((t - t0) / 18000) % 1, s = 1.12 + .06 * Math.sin(k * Math.PI * 2);
+      x.save(); x.fillStyle = '#2a251f'; x.fillRect(0, 0, c.width, c.height);
+      x.translate(c.width / 2, c.height / 2); x.scale(s, s); x.translate(-st.width / 2 + 120 * Math.sin(k * Math.PI * 2), -st.height / 2 + 30);
+      x.drawImage(st, 0, 0); x.restore();
+      const g = x.createLinearGradient(0, 0, 0, c.height); g.addColorStop(0, 'rgba(0,0,0,.05)'); g.addColorStop(1, 'rgba(0,0,0,.45)'); x.fillStyle = g; x.fillRect(0, 0, c.width, c.height);
+      if (!window.__freeze) requestAnimationFrame(f); }
+    requestAnimationFrame(f);
+  })();
+
+  // ---------- nav shadow, sticky bar, reveals
+  const nav = $('nav'), mbar = $('mbar'), build = $('build');
+  addEventListener('scroll', () => {
+    nav.classList.toggle('scrolled', scrollY > 10);
+    const r = build.getBoundingClientRect(); mbar.classList.toggle('show', scrollY > 600 && !(r.top < innerHeight && r.bottom > 0));
+  }, { passive: true });
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: .12 });
+  document.querySelectorAll('.rv').forEach(el => io.observe(el));
+
+
+  // ---------- audience variants: ?for=mom | memory | faraway | faith | newhome | visited (also works as #for=...)
+  const VARIANTS = {
+    mom:     { eye: 'A gift for Mom, from Jerusalem', h1: 'Give Mom a blessing', em: 'from the Western Wall.', lead: "Write a few words for her. We carry them by hand to the Western Wall in Jerusalem, film the moment, and send her a framed keepsake she'll keep for years.", img: 'img/gift-grandma.jpg', occ: 'For Mom' },
+    memory:  { eye: 'In loving memory', h1: 'A note for someone you miss,', em: 'placed in the Western Wall.', lead: 'Write the words you wish you could still say. We place them between the stones in Jerusalem, film the moment for you, and send them home framed, a quiet keepsake to remember by.', img: 'img/gift-memory.jpg', occ: 'In memory' },
+    faraway: { eye: "When you can't be there", h1: "When you can't be there,", em: 'send your words to Jerusalem.', lead: "Write a few words of strength for someone going through a hard time. We place them in the Western Wall, film the moment, and send them a framed keepsake that says: I'm with you.", img: 'img/gift-dinner.jpg', occ: 'Healing' },
+    faith:   { eye: 'Pray for the peace of Jerusalem', h1: 'Your prayer,', em: 'placed in the Western Wall in Jerusalem.', lead: 'Write your prayer, or a blessing for someone you love. We carry it by hand to the Western Wall, film the moment, and send it home framed, in olive wood from the Holy Land if you wish.', img: 'img/gift-family-wall.jpg', occ: 'Peace of Jerusalem' },
+    newhome: { eye: 'A blessing for a new home', h1: 'The first thing on their new wall:', em: 'a blessing from Jerusalem.', lead: 'Write a blessing for their new home. We place it in the Western Wall, film the moment, and send it to them framed, ready to hang.', img: 'img/gift-newhome.jpg', occ: 'New home' },
+    holyland: { eye: 'A blessing from the Holy Land', h1: 'Your prayer,', em: 'carried to Jerusalem.', lead: 'Write a prayer or a blessing for someone you love. We place it by hand in the Western Wall, the ancient wall of the Temple Mount, where people of every faith have prayed for centuries, film the moment, and send it home framed.', img: 'img/gift-blessing.jpg', occ: 'A blessing', star: false, order: ['A blessing', 'Peace of Jerusalem', 'For Mom', 'For Dad', 'New home', 'Healing', 'In memory', 'Wedding', 'New baby', 'For family'] },
+    visited: { eye: "For those who've stood at the Wall", h1: 'Go back to the Wall,', em: 'from home.', lead: 'Remember standing there? Write a new note. We place it between the stones in Jerusalem, film the moment for you, and send it home framed.', img: 'img/hand-note.jpg', occ: 'For family' }
+  };
+  const vKey = (new URLSearchParams(location.search).get('for') || (location.hash.match(/for=(\w+)/) || [])[1] || '').toLowerCase();
+  const V = VARIANTS[vKey];
+  if (V) {
+    $('hEye').textContent = V.eye;
+    $('hH1').textContent = V.h1 + ' '; const em = document.createElement('em'); em.textContent = V.em; $('hH1').appendChild(em);
+    $('hLead').textContent = V.lead;
+    $('hImg').src = V.img;
+    if (V.star === false) { $('star').checked = false; }
+    document.documentElement.dataset.variant = vKey;
+  }
+  setOcc(V ? V.occ : 'For Mom');
+  document.fonts.ready.then(() => { STONE = null; schedule(); });
+
+  // ---------- reviews: add ONLY real reviews from customers who received their gift.
+  // Shape: { text, name: 'Ruth K.', place: 'Boca Raton, FL', occasion: 'For her granddaughter', stars: 5, photo: 'img/rev-ruth.jpg' (optional, with permission) }
+  const REVIEWS = [];
+  if (REVIEWS.length) {
+    $('reviews').hidden = false;
+    $('revGrid').innerHTML = REVIEWS.map(r => `<div class="rev"><div class="st">${'★'.repeat(r.stars || 5)}</div><p>${r.text}</p><div class="who">${r.photo ? `<img src="${r.photo}" alt="">` : ''}<span><b>${r.name}</b>${r.place}${r.occasion ? ' · ' + r.occasion : ''}<br><span class="vf">✓ Verified purchase</span></span></div></div>`).join('');
+  }
+  window.__app = { setOcc, S };
+})();
+</script>
+
+<script>
+(function(){
+  var car=document.getElementById('hCar'); if(!car) return;
+  var imgs=[].slice.call(car.querySelectorAll('img,video')), dots=[].slice.call(car.querySelectorAll('.hdots button')), i=0, t, tag=car.querySelector('.vtag');
+  function go(n){ imgs[i].classList.remove('on'); dots[i].classList.remove('on'); if(imgs[i].tagName==='VIDEO') imgs[i].pause(); i=(n+imgs.length)%imgs.length; var s=imgs[i]; s.classList.add('on'); dots[i].classList.add('on'); if(s.tagName==='VIDEO'){ try{ s.currentTime=0; var p=s.play(); if(p&&p.catch) p.catch(function(){}); }catch(e){} } if(tag) tag.classList.toggle('on', s.hasAttribute('data-ill')); }
+  function play(){ clearInterval(t); t=setInterval(function(){ go(i+1); },2000); }
+  dots.forEach(function(d,k){ d.addEventListener('click',function(){ go(k); play(); }); });
+  car.addEventListener('mouseenter',function(){ clearInterval(t); }); car.addEventListener('mouseleave',play);
+  var x0=null; car.addEventListener('touchstart',function(e){ x0=e.touches[0].clientX; },{passive:true});
+  car.addEventListener('touchend',function(e){ if(x0===null) return; var dx=e.changedTouches[0].clientX-x0; if(Math.abs(dx)>40){ go(i+(dx<0?1:-1)); play(); } x0=null; });
+  if(!matchMedia('(prefers-reduced-motion: reduce)').matches) play();
+})();
+</script>
+</body>
+</html>
