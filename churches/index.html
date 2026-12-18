@@ -114,6 +114,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
 header .btn{display:none}
 }
 </style>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-X6LMX9VR0Y"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-X6LMX9VR0Y');</script>
 <script>(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","zur4no87zx");</script>
 </head>
 <body>
@@ -227,6 +229,7 @@ header .btn{display:none}
 document.getElementById('qf').addEventListener('submit',function(e){
 e.preventDefault();var f=new FormData(this);
 var body='Name: '+f.get('name')+'\nChurch, ministry or school: '+f.get('church')+'\nNumber of people: '+f.get('count')+'\nWhen: '+f.get('when')+'\nGifts for: '+f.get('for')+'\n\n'+f.get('msg');
+if(window.gtag)gtag('event','generate_lead',{lead_type:'church_quote',gift_for:f.get('for')});
 location.href='mailto:hello@westernwallgifts.com?subject='+encodeURIComponent('Church quote: '+f.get('church'))+'&body='+encodeURIComponent(body);
 });
 </script>
