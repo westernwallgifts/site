@@ -872,7 +872,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
     <details><summary>When will the gift arrive?</summary><p>Notes are placed within 14 days. The keepsake ships after placement and arrives in about 3 weeks from your order. You get a printable gift card by email right away, to give on the day.</p></details>
     <details><summary>Who reads my note?</summary><p>Only the person who copies it by hand. Your words are never shared or used in marketing. If you turn on "Keep it between you and the Wall", the card says a prayer was placed, without your words.</p></details>
     <details><summary>Can I write in Hebrew, or in my own handwriting?</summary><p>Yes. Write in any language, on screen or on paper. Upload a photo of your note and we'll copy it by hand onto the card.</p></details>
-    <details><summary>What size is it, and what is the frame made of?</summary><p>The Framed Keepsake is about 18 x 11 inches, in a solid wood frame with a double mat and real glass, ready to hang or stand on a shelf. The Olive Wood Keepsake is the same piece in a frame of olive wood from the Holy Land.</p></details>
+    <details><summary>What size is it, and what is the frame made of?</summary><p>The Framed Keepsake is about 18 x 11 inches, in a solid wood frame with a mat and shatter-resistant glazing, ready to hang or stand on a shelf. The Olive Wood Keepsake is the same piece in a frame of olive wood from the Holy Land.</p></details>
     <details><summary>Can I send it straight to someone else?</summary><p>Yes. At checkout choose "Ship to them" and add their address. We'll include a card with your name and message.</p></details>
     <details><summary>What if something goes wrong with my order?</summary><p>Write to us and we'll make it right. A damaged frame is replaced free, and our placement promise is backed by a full refund.</p></details>
   </div>
@@ -898,22 +898,22 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
     <button class="x" id="close" aria-label="Close">×</button>
     <div class="l">
       <h3 id="coTitle">Almost there</h3>
-      <div class="sub">Two quick things, then payment.</div>
+      <div class="sub">Two quick things and your order is in.</div>
       <div class="fld"><label class="f" for="email">Your email (we send the video and gift card here)</label><input class="inp" id="email" type="email" placeholder="you@example.com" autocomplete="email" inputmode="email"></div>
       <div class="fld seg" id="shipSeg">
         <button class="on" data-s="them"><b>Ship to them</b><small>We include your card</small></button>
         <button data-s="me"><b>Ship to me</b><small>I'll give it in person</small></button>
       </div>
-      <p class="mini-note">You'll add the shipping address at payment. Your printable gift card is emailed right away.</p>
+      <p class="mini-note">We email you a secure payment link with your order confirmation, and you add the shipping address there.</p>
       <label class="check"><input type="checkbox" id="xp"> Add express placement, within 5 days (+$15)</label>
     </div>
     <div class="r">
       <div class="mini-prev"><div class="m"><img id="miniImg" alt="Your print"></div></div>
       <div id="lines"></div>
-      <button class="btn wide" id="pay" style="margin-top:18px">Continue to secure payment</button>
-      <div class="secure"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>Secure payment with PayPal or card</div>
+      <button class="btn wide" id="pay" style="margin-top:18px">Place my order</button>
+      <div class="secure"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>Pay securely by PayPal or card through the link we email you</div>
       <p class="refund">Not placed and filmed within 14 days? 100% back to your original payment. Frame arrives damaged? Send a photo and we replace it free.</p>
-      <div class="paynote" id="paynote">Preview: payments open at launch. Your note was not sent.</div>
+      <div class="paynote" id="paynote"></div>
     </div>
   </div>
 </div>
@@ -1284,7 +1284,27 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
   document.addEventListener('keydown', e => { if (e.key === 'Escape') close(); });
   $('xp').addEventListener('change', lines);
   document.querySelectorAll('#shipSeg button').forEach(b => b.onclick = () => { S.ship = b.dataset.s; document.querySelectorAll('#shipSeg button').forEach(x => x.classList.toggle('on', x === b)); });
-  $('pay').onclick = () => $('paynote').classList.add('on');
+  $('pay').onclick = async () => {
+    const em = $('email').value.trim(), note = $('paynote');
+    if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em)) { note.textContent = 'Please add your email so we can send your confirmation.'; note.classList.add('on'); $('email').focus(); return; }
+    const [n, name] = PRICES[S.pkg], xp = $('xp').checked;
+    const data = { _subject: 'New order: ' + name + ' for ' + ($('recip').value || 'someone'), _template: 'table', _captcha: 'false',
+      email: em, product: name, total: '$' + (n + (xp ? 15 : 0)), express: xp ? 'Yes' : 'No', ship_to: S.ship === 'them' ? 'Recipient' : 'Buyer',
+      for: $('recip').value, from: $('from').value, occasion: S.occ || '', note: ($('blessing') || {}).value || '' };
+    const btn = $('pay'); btn.disabled = true; btn.textContent = 'Sending your order…';
+    try {
+      const r = await fetch('https://formsubmit.co/ajax/hello@westernwallgifts.com', { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(data) });
+      if (!r.ok) throw 0;
+      note.textContent = 'Thank you, your order is in. Within one business day we will email ' + em + ' your confirmation and a secure payment link. Your note is placed once payment is complete.';
+      btn.textContent = 'Order received';
+    } catch (e) {
+      const body = Object.entries(data).filter(([k]) => k[0] !== '_').map(([k, v]) => k + ': ' + v).join('\n');
+      location.href = 'mailto:hello@westernwallgifts.com?subject=' + encodeURIComponent(data._subject) + '&body=' + encodeURIComponent(body);
+      note.textContent = 'Your email app should open with your order filled in. Send it and we will reply with a payment link.';
+      btn.disabled = false; btn.textContent = 'Place my order';
+    }
+    note.classList.add('on');
+  };
 
   // ---------- step 2 card: a slow, quiet stone close-up
   (function wall() {
