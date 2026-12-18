@@ -566,6 +566,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 .unique li span{color:var(--ink2);font-size:15px;line-height:1.45}
 @media(max-width:860px){.unique{grid-template-columns:1fr;padding:22px}.unique ul{grid-template-columns:1fr;gap:14px}}
 </style>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-X6LMX9VR0Y"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-X6LMX9VR0Y');</script>
 <script>(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","zur4no87zx");</script>
 </head>
 <body>
@@ -1296,6 +1298,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
     try {
       const r = await fetch('https://formsubmit.co/ajax/hello@westernwallgifts.com', { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(data) });
       if (!r.ok) throw 0;
+      if (window.gtag) gtag('event', 'generate_lead', { value: n + (xp ? 15 : 0), currency: 'USD', item_name: name, lead_type: 'order_request' });
       note.textContent = 'Thank you, your order is in. Within one business day we will email ' + em + ' your confirmation and a secure payment link. Your note is placed once payment is complete.';
       btn.textContent = 'Order received';
     } catch (e) {
