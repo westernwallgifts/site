@@ -368,7 +368,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 .signwrap .sigbox{flex:1;height:76px;border:0;border-bottom:2px solid var(--stone2);border-radius:0;background:transparent}
 .signwrap .sigbox .hint{font-family:"Caveat Variable";font-size:22px;color:#c8bda9}
 .toggle{background:var(--paper2)}
-.pkgs{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.pkgs{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
 .pkg{display:flex;flex-direction:column;padding:0;overflow:hidden;border-radius:18px;border:2px solid var(--line);background:#fff;text-align:left;gap:0}
 .pkg img{width:100%;aspect-ratio:1;object-fit:cover}
 .pkg .pk-t{padding:12px 14px 2px}
@@ -396,7 +396,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
   .preview{max-width:270px}
   .prev-cap{flex-direction:column;align-items:center;gap:2px}
   .blessings{grid-template-columns:1fr}
-  .pkgs{grid-template-columns:1fr 1fr 1fr;gap:8px}
+  .pkgs{grid-template-columns:1fr 1fr;gap:8px}
   .pkg .pk-t small{display:none}
   .pkg .pk-t{padding:10px 10px 0}.pkg .pr{padding:2px 10px 12px;font-size:15px}.pkg .pr s{display:none}
   .panel{padding:22px 18px}
@@ -593,7 +593,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
       <div class="ctas">
         <a class="btn" href="#build" data-cta="hero">Write their note <span class="arr">→</span></a>
       </div>
-      <div class="price-note">Framed keepsake <b>$129</b> · Note and video from <b>$39</b> · Free US shipping</div>
+      <div class="price-note">Framed keepsake from <b>$99</b> · Note and video from <b>$39</b> · Free US shipping</div>
       <div class="unique-note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.4 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/></svg><span><b>One of a kind.</b> Their words, copied by hand, placed on their own day, on their own video. No two are ever alike.</span></div>
       <div class="ticks">
         <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Placed by hand within 14 days</div>
@@ -837,8 +837,9 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
           <div class="part-h"><h3>Choose the gift</h3><span class="hand">free shipping on all</span></div>
           <div class="pkgs" id="pkgs">
             <button class="pkg" data-p="card"><img src="img/card-closeup.jpg" alt="" loading="lazy"><span class="pk-t"><b>Note and Video</b><small>Their personal video, plus their card mailed flat</small></span><span class="pr">$39</span><span class="ck"></span></button>
-            <button class="pkg on" data-p="framed"><span class="badge">Our pick</span><img src="img/product-frame.jpg" alt="" loading="lazy"><span class="pk-t"><b>Framed Keepsake</b><small>Framed keepsake plus their personal video</small></span><span class="pr">$129</span><span class="ck"></span></button>
-            <button class="pkg" data-p="olive"><img src="img/gift-memory.jpg" alt="" loading="lazy"><span class="pk-t"><b>Olive Wood Keepsake</b><small>Holy Land olive wood, plus their personal video</small></span><span class="pr">$159</span><span class="ck"></span></button>
+            <button class="pkg" data-p="classic"><img src="img/home-frame-shelf.jpg" alt="" loading="lazy"><span class="pk-t"><b>Classic Keepsake</b><small>14 x 11 in, solid wood frame, plus their personal video</small></span><span class="pr">$99</span><span class="ck"></span></button>
+            <button class="pkg on" data-p="framed"><span class="badge">Our pick</span><img src="img/product-frame.jpg" alt="" loading="lazy"><span class="pk-t"><b>Large Keepsake</b><small>17 x 11 in, solid wood frame, plus their personal video</small></span><span class="pr">$129</span><span class="ck"></span></button>
+            <button class="pkg" data-p="olive"><img src="img/gift-memory.jpg" alt="" loading="lazy"><span class="pk-t"><b>Olive Wood Keepsake</b><small>17 x 11 in, Holy Land olive wood, plus their personal video</small></span><span class="pr">$159</span><span class="ck"></span></button>
           </div>
 
           <div class="tline">
@@ -849,7 +850,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
         </div>
 
         <div class="summary">
-          <div class="tot"><span id="sumName">Framed Keepsake</span><b id="total">$129</b></div>
+          <div class="tot"><span id="sumName">Large Keepsake</span><b id="total">$129</b></div>
           <button class="btn" id="checkout" data-cta="builder">Next: delivery <span class="arr">→</span></button>
         </div>
         <div class="reassure">
@@ -859,7 +860,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
       </div>
       <div class="preview">
         <div class="frame"><div class="mat"><canvas id="print" width="1600" height="1000"></canvas></div></div>
-        <div class="prev-cap"><span id="prevCap">Live preview · 18x11 in, solid wood frame</span><span class="hand">copied by hand</span></div>
+        <div class="prev-cap"><span id="prevCap">Live preview · 17x11 in, solid wood frame</span><span class="hand">copied by hand</span></div>
       </div>
     </div>
   </div>
@@ -875,7 +876,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
     <details><summary>When will the gift arrive?</summary><p>Notes are placed within 14 days. The keepsake ships after placement and arrives in about 3 weeks from your order. You get a printable gift card by email right away, to give on the day.</p></details>
     <details><summary>Who reads my note?</summary><p>Only the person who copies it by hand. Your words are never shared or used in marketing. If you turn on "Keep it between you and the Wall", the card says a prayer was placed, without your words.</p></details>
     <details><summary>Can I write in Hebrew, or in my own handwriting?</summary><p>Yes. Write in any language, on screen or on paper. Upload a photo of your note and we'll copy it by hand onto the card.</p></details>
-    <details><summary>What size is it, and what is the frame made of?</summary><p>The Framed Keepsake is about 18 x 11 inches, in a solid wood frame with a mat and shatter-resistant glazing, ready to hang or stand on a shelf. The Olive Wood Keepsake is the same piece in a frame of olive wood from the Holy Land.</p></details>
+    <details><summary>What size is it, and what is the frame made of?</summary><p>There are two sizes. The Classic Keepsake is 14 x 11 inches (about 36 x 28 cm), a good fit for a shelf or a hallway. The Large Keepsake is 17 x 11 inches (about 43 x 28 cm), for a wall where it can be the main piece. Both come in a solid wood frame with shatter-resistant glazing, ready to hang or stand. The Olive Wood Keepsake is the large size in a frame of olive wood from the Holy Land.</p></details>
     <details><summary>Can I send it straight to someone else?</summary><p>Yes. At checkout choose "Ship to them" and add their address. We'll include a card with your name and message.</p></details>
     <details><summary>What if something goes wrong with my order?</summary><p>Write to us and we'll make it right. A damaged frame is replaced free, and our placement promise is backed by a full refund.</p></details>
   </div>
@@ -894,7 +895,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
   <div class="wrap"><span>© 2026 Written in Jerusalem · Lifestyle photos on this page are illustrations, not customers</span><span>Questions? hello@westernwallgifts.com</span></div>
 </footer>
 
-<div class="mbar" id="mbar"><div><small id="mbName">Framed Keepsake, free shipping</small><b id="mbPrice">$129</b></div><a class="btn" href="#build" data-cta="mbar">Write their note</a></div>
+<div class="mbar" id="mbar"><div><small id="mbName">Large Keepsake, free shipping</small><b id="mbPrice">$129</b></div><a class="btn" href="#build" data-cta="mbar">Write their note</a></div>
 
 <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="coTitle">
   <div class="sheet" style="position:relative">
@@ -925,8 +926,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 (() => {
   const $ = id => document.getElementById(id);
   const PW = 1600, PH = 1000;
-  const PRICES = { card: [39, 'Note and Video'], framed: [129, 'Framed Keepsake'], olive: [159, 'Olive Wood Keepsake'] };
-  const CAPS = { card: 'Their card, mailed flat with the video link', framed: 'Live preview · 18x11 in, solid wood frame', olive: 'Live preview · 18x11 in, Holy Land olive wood' };
+  const PRICES = { card: [39, 'Note and Video'], classic: [99, 'Classic Keepsake'], framed: [129, 'Large Keepsake'], olive: [159, 'Olive Wood Keepsake'] };
+  const CAPS = { card: 'Their card, mailed flat with the video link', classic: 'Live preview · 14x11 in, solid wood frame', framed: 'Live preview · 17x11 in, solid wood frame', olive: 'Live preview · 17x11 in, Holy Land olive wood' };
   const S = { occ: null, method: 'ready', pkg: 'framed', ship: 'them' };
 
   // ---------- occasions and starting words
@@ -1172,7 +1173,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
     for (let i = 0; i < D.length; i += 4) { const n = (r() - .5) * amt; D[i] += n; D[i + 1] += n; D[i + 2] += n; }
     x.putImageData(d, 0, 0); return c;
   }
-  // geometry of the piece (1600 x 1000 = 18 x 11 in)
+  // geometry of the preview canvas (1600 x 1000)
   const WIN = { x: 120, y: 120, w: 640, h: 760 };
   const CD = { x: 870, y: 128, w: 620, h: 744 };
   function deckle(w, h, seed) {
