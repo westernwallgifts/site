@@ -17,6 +17,7 @@
 <meta property="og:url" content="https://westernwallgifts.com/churches/">
 <meta name="twitter:card" content="summary_large_image">
 <style>
+@font-face{font-family:"Cinzel";src:url(/fonts/cinzel-latin-500-normal.woff2) format("woff2");font-weight:500;font-display:swap}
 @font-face{font-family:"Bricolage";src:url(/fonts/bricolage-grotesque-latin-wght-normal.woff2) format("woff2");font-weight:200 800;font-display:swap}
 @font-face{font-family:"Rubik";src:url(/fonts/rubik-latin-wght-normal.woff2) format("woff2");font-weight:300 900;font-display:swap}
 @font-face{font-family:"Caveat";src:url(/fonts/caveat-latin-wght-normal.woff2) format("woff2");font-weight:400 700;font-display:swap}
@@ -42,7 +43,9 @@ p{margin:0;color:var(--ink2)}
 header{position:sticky;top:0;z-index:5;background:rgba(251,248,242,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
 header .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
 .logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:"Bricolage",sans-serif;font-weight:500;font-size:19px}
-.logo img{width:28px;height:28px}
+.logo img{width:34px;height:34px}
+.logo .wm{font-family:"Cinzel",serif;font-weight:500;text-transform:uppercase;letter-spacing:.1em;font-size:17px}
+@media(max-width:560px){.logo .wm{font-size:13px;letter-spacing:.06em}}
 header .btn{padding:10px 20px;font-size:16px}
 .hero{padding:64px 0 88px}
 .hero .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:56px;align-items:center}
@@ -120,7 +123,7 @@ header .btn{display:none}
 </head>
 <body>
 <header><div class="wrap">
-<a class="logo" href="/churches/"><img src="/favicon.svg" alt="">Western Wall Gifts</a>
+<a class="logo" href="/churches/"><img src="/favicon.svg" alt=""><span class="wm">Western Wall Gifts</span></a>
 <a class="btn" href="#quote">Request a church quote</a>
 </div></header>
 
