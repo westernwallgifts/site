@@ -20,6 +20,7 @@
 <title>Written in Jerusalem - a note placed in the Western Wall (Kotel), framed for home</title>
 <meta name="description" content="Your words, copied by hand, placed between the stones of the Western Wall, filmed for you, and delivered as a framed keepsake.">
 <style>
+@font-face{font-family:"Cinzel";src:url(/fonts/cinzel-latin-500-normal.woff2) format("woff2");font-weight:500;font-display:swap}
 @font-face{font-family:"Bricolage";src:url(fonts/bricolage-grotesque-latin-wght-normal.woff2) format("woff2");font-weight:200 800;font-display:swap}
 @font-face{font-family:"Rubik Variable";src:url(fonts/rubik-latin-wght-normal.woff2) format("woff2");font-weight:300 900;font-display:swap}
 @font-face{font-family:"Rubik Variable";src:url(fonts/rubik-hebrew-wght-normal.woff2) format("woff2");font-weight:300 900;font-display:swap;unicode-range:U+0590-05FF,U+200C-2010,U+20AA,U+25CC,U+FB1D-FB4F}
@@ -63,7 +64,8 @@ nav{position:sticky;top:0;z-index:40;background:rgba(252,249,244,.9);backdrop-fi
 nav.scrolled{border-color:var(--line)}
 nav .wrap{display:flex;align-items:center;height:68px;gap:28px}
 .logo{display:flex;align-items:center;gap:10px;font-family:"Bricolage";font-weight:750;font-size:19px;letter-spacing:-.02em;text-decoration:none}
-.logo svg,.logo img{width:28px;height:28px;flex:none}
+.logo svg,.logo img{width:34px;height:34px;flex:none}
+.logo .wm{font-family:"Cinzel",serif;font-weight:500;text-transform:uppercase;letter-spacing:.1em;font-size:17px}
 nav .links{display:flex;gap:26px;margin-left:auto;font-size:15px;color:var(--ink2)}
 nav .links a{text-decoration:none}nav .links a:hover{color:var(--blue)}
 nav .btn{padding:11px 20px;font-size:15px;box-shadow:none}
@@ -518,6 +520,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
   .ticks{grid-template-columns:1fr}
   .sec-head{flex-direction:column;align-items:flex-start;gap:10px}
   .logo{font-size:17px;white-space:nowrap}
+  .logo .wm{font-size:13px;letter-spacing:.06em}
   nav .btn{white-space:nowrap;padding:10px 16px;font-size:14px}
   nav .wrap{gap:12px}
   .tab svg{display:none}
@@ -576,9 +579,9 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 
 <nav id="nav">
   <div class="wrap">
-    <a class="logo" href="#top" aria-label="Written in Jerusalem home">
-      <img src="favicon.svg" alt="" width="28" height="28">
-      Written in Jerusalem
+    <a class="logo" href="#top" aria-label="Western Wall Gifts home">
+      <img src="favicon.svg" alt="" width="34" height="34">
+      <span class="wm">Western Wall Gifts</span>
     </a>
     <a class="btn" href="#build" data-cta="nav" style="margin-left:auto">Write their note</a>
   </div>
