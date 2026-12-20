@@ -646,7 +646,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
     </div>
     <div class="arr-list rv"><div class="list list4">
         <div><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="3" width="16" height="18" rx="1"/><rect x="7" y="6" width="10" height="9"/></svg></span><p><b>A real keepsake</b><span>A photo of the Wall and their hand-copied card in a double mat, in a solid wood frame. Or choose Holy Land olive wood.</span></p></div>
-        <div><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h2v2h-2zM18 18h2v2h-2zM14 18h2M18 14h2"/></svg></span><p><b>The moment, on video</b><span>A small keepsake card comes with the frame. Scan its code to watch their note being placed.</span></p></div>
+        <div><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h2v2h-2zM18 18h2v2h-2zM14 18h2M18 14h2"/></svg></span><p><b>The moment, on video</b><span>Every package includes a small card with a code. Scan it to watch their note being placed.</span></p></div>
         <div><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7h16v12H4z"/><path d="m4 7 8 6 8-6"/></svg></span><p><b>A card with your message</b><span>So they know who sent it, and why.</span></p></div>
         <div><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 12h4l3-7 4 14 3-7h4"/></svg></span><p><b>Updates by email</b><span>You get the video first, the day your note is placed, then tracking for the frame.</span></p></div>
       </div>
@@ -836,7 +836,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
         <div class="part">
           <div class="part-h"><h3>Choose the gift</h3><span class="hand">free shipping on all</span></div>
           <div class="pkgs" id="pkgs">
-            <button class="pkg" data-p="card"><img src="img/card-closeup.jpg" alt="" loading="lazy"><span class="pk-t"><b>Note and Video</b><small>Their personal video, plus their card mailed flat</small></span><span class="pr">$39</span><span class="ck"></span></button>
+            <button class="pkg" data-p="card"><img src="img/card-closeup.jpg" alt="" loading="lazy"><span class="pk-t"><b>Note and Video</b><small>Their personal video, their card mailed flat, and a small card whose code plays the video</small></span><span class="pr">$39</span><span class="ck"></span></button>
             <button class="pkg" data-p="classic"><img src="img/home-frame-shelf.jpg" alt="" loading="lazy"><span class="pk-t"><b>Classic Keepsake</b><small>14 x 11 in, solid wood frame, plus their personal video</small></span><span class="pr">$99</span><span class="ck"></span></button>
             <button class="pkg on" data-p="framed"><span class="badge">Our pick</span><img src="img/product-frame.jpg" alt="" loading="lazy"><span class="pk-t"><b>Large Keepsake</b><small>17 x 11 in, solid wood frame, plus their personal video</small></span><span class="pr">$129</span><span class="ck"></span></button>
             <button class="pkg" data-p="olive"><img src="img/gift-memory.jpg" alt="" loading="lazy"><span class="pk-t"><b>Olive Wood Keepsake</b><small>17 x 11 in, Holy Land olive wood, plus their personal video</small></span><span class="pr">$159</span><span class="ck"></span></button>
@@ -869,7 +869,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 <section class="faq" id="faq">
   <div class="wrap">
     <h2 class="rv">Questions, answered</h2>
-    <details><summary>Is my note really placed in the Western Wall?</summary><p>Yes. Every note is placed by hand in Jerusalem and filmed. You receive your video by email, and the code on the small card that comes with the frame opens it too. If we can't place and film your note within 14 days, we refund you in full.</p></details>
+    <details><summary>Is my note really placed in the Western Wall?</summary><p>Yes. Every note is placed by hand in Jerusalem and filmed. You receive your video by email, and the code on the small card in every package opens it too. If we can't place and film your note within 14 days, we refund you in full.</p></details>
     <details><summary>Can someone who isn't Jewish send a note?</summary><p>Yes. People of every faith place notes at the Wall, and every note gets the same care.</p></details>
     <details><summary>Who are you?</summary><p>A small team in Israel, minutes from the Western Wall. We copy each note by hand, place it, and film it ourselves. Write to us any time at hello@westernwallgifts.com.</p></details>
     <details><summary>What happens to my note after it is placed?</summary><p>It stays between the stones with all the other prayers. Twice a year, before Passover and Rosh Hashanah, the notes in the Wall are gathered without being read and buried on the Mount of Olives, as is the custom for sacred writing.</p></details>
@@ -927,7 +927,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
   const $ = id => document.getElementById(id);
   const PW = 1600, PH = 1000;
   const PRICES = { card: [39, 'Note and Video'], classic: [99, 'Classic Keepsake'], framed: [129, 'Large Keepsake'], olive: [159, 'Olive Wood Keepsake'] };
-  const CAPS = { card: 'Their card, mailed flat with the video link', classic: 'Live preview · 14x11 in, solid wood frame', framed: 'Live preview · 17x11 in, solid wood frame', olive: 'Live preview · 17x11 in, Holy Land olive wood' };
+  const CAPS = { card: 'Their card, mailed flat, with a code card that plays the video', classic: 'Live preview · 14x11 in, solid wood frame', framed: 'Live preview · 17x11 in, solid wood frame', olive: 'Live preview · 17x11 in, Holy Land olive wood' };
   const S = { occ: null, method: 'ready', pkg: 'framed', ship: 'them' };
 
   // ---------- occasions and starting words
